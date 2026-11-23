@@ -49,11 +49,11 @@
 #     ymin = int((yc - bh/2) * h)
 #     xmax = int((xc + bw/2) * w)
 #     ymax = int((yc + bh/2) * h)
-    
+
 #     # Color coding: 0=human (Blue), 1=bus (Green), 2=semi (Red)
 #     color = (255, 0, 0) if cid == 0 else ((0, 255, 0) if cid == 1 else (0, 0, 255))
 #     class_names = {0: "human", 1: "bus", 2: "semi"}
-    
+
 #     cv2.rectangle(img, (xmin, ymin), (xmax, ymax), color, 2)
 #     cv2.putText(img, class_names.get(cid, str(cid)), (xmin, max(20, ymin-5)), cv2.FONT_HERSHEY_SIMPLEX, 0.6, color, 2)
 
@@ -73,15 +73,15 @@
 #     img_name = os.path.basename(img_path)
 #     base_name = os.path.splitext(img_name)[0]
 #     label_path = os.path.join(label_dir, base_name + ".txt")
-    
+
 #     current_img = cv2.imread(img_path)
 #     if current_img is None:
 #         idx += 1
 #         continue
-        
+
 #     h, w, _ = current_img.shape
 #     boxes = []
-    
+
 #     # Load existing labels if file already exists
 #     if os.path.exists(label_path):
 #         with open(label_path, "r") as f:
@@ -89,20 +89,20 @@
 #                 parts = line.strip().split()
 #                 if len(parts) == 5:
 #                     boxes.append([int(parts[0]), float(parts[1]), float(parts[2]), float(parts[3]), float(parts[4])])
-                    
+
 #     temp_img = current_img.copy()
 #     for b in boxes:
 #         draw_yolo_box(temp_img, b)
 #     cv2.imshow("Local Annotator", temp_img)
-    
+
 #     while True:
 #         key = cv2.waitKey(1) & 0xFF
-        
+
 #         if key == ord('q'):
 #             print("Exiting annotator.")
 #             cv2.destroyAllWindows()
 #             exit()
-            
+
 #         elif key == ord('n') or key == 13: # 'n' or Enter key
 #             # Save YOLO txt file
 #             with open(label_path, "w") as f:
@@ -111,31 +111,31 @@
 #             print(f"Saved: {label_path}")
 #             idx += 1
 #             break
-            
+
 #         elif key in [ord('0'), ord('1'), ord('2')]:
 #             if start_point and end_point:
 #                 cid = int(chr(key))
 #                 x1, y1 = start_point
 #                 x2, y2 = end_point
-                
+
 #                 xmin, xmax = min(x1, x2), max(x1, x2)
 #                 ymin, ymax = min(y1, y2), max(y1, y2)
-                
+
 #                 # Convert pixel points to normalized YOLO format
 #                 box_w = (xmax - xmin) / w
 #                 box_h = (ymax - ymin) / h
 #                 xc = (xmin + xmax) / 2.0 / w
 #                 yc = (ymin + ymax) / 2.0 / h
-                
+
 #                 boxes.append([cid, xc, yc, box_w, box_h])
 #                 start_point, end_point = None, None
-                
+
 #                 # Redraw
 #                 temp_img = current_img.copy()
 #                 for b in boxes:
 #                     draw_yolo_box(temp_img, b)
 #                 cv2.imshow("Local Annotator", temp_img)
-                
+
 #         elif key == ord('c'): # Clear boxes
 #             boxes = []
 #             temp_img = current_img.copy()
@@ -351,6 +351,7 @@ loadList();
 </html>
 """
 
+
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         parsed = urlparse(self.path)
@@ -363,7 +364,8 @@ class Handler(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(HTML_PAGE.encode())
         elif path == '/images':
-            imgs = sorted([os.path.basename(f) for f in glob.glob(os.path.join(IMAGE_DIR, "img_*.jpg"))])
+            imgs = sorted([os.path.basename(f) for f in glob.glob(
+                os.path.join(IMAGE_DIR, "img_*.jpg"))])
             self.send_response(200)
             self.send_header('Content-Type', 'application/json')
             self.end_headers()
@@ -390,7 +392,8 @@ class Handler(BaseHTTPRequestHandler):
                     for line in f:
                         parts = line.strip().split()
                         if len(parts) == 5:
-                            box_list.append([int(parts[0]), float(parts[1]), float(parts[2]), float(parts[3]), float(parts[4])])
+                            box_list.append([int(parts[0]), float(parts[1]), float(
+                                parts[2]), float(parts[3]), float(parts[4])])
             self.send_response(200)
             self.send_header('Content-Type', 'application/json')
             self.end_headers()
@@ -404,16 +407,23 @@ class Handler(BaseHTTPRequestHandler):
             boxes = data['boxes']
             base = os.path.splitext(fname)[0]
             lpath = os.path.join(IMAGE_DIR, base + ".txt")
-            
+
             with open(lpath, 'w') as f:
                 for b in boxes:
-                    f.write(f"{b[0]} {b[1]:.6f} {b[2]:.6f} {b[3]:.6f} {b[4]:.6f}\n")
-            
+                    f.write(
+                        f"{b[0]} {b[1]:.6f} {b[2]:.6f} {b[3]:.6f} {b[4]:.6f}\n")
+
             self.send_response(200)
             self.end_headers()
             self.wfile.write(b"OK")
+
 
 if __name__ == '__main__':
     server = HTTPServer(('0.0.0.0', 8080), Handler)
     print("Web Annotator started! Open http://localhost:8080 in your browser.")
     server.serve_forever()
+
+    # exam is 5 - 10 pts
+    # ex
+    # justify why you trained your model for x epochs?
+    # what is overfitting?

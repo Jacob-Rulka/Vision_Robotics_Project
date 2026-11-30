@@ -4,8 +4,8 @@ import random
 import shutil
 
 # Path to your extracted images directory
-image_dir = "/workspaces/Fall26_Fall_ML/Project_Step_3_prepare_the_data/dataset/"
-output_dir = "/workspaces/Fall26_Fall_ML/Project_Step_3_prepare_the_data/dataset_split/"
+image_dir = "/workspaces/Fall26_Fall_ML/Project_Step_3_prepare_the_data/final_dataset/"
+output_dir = "/workspaces/Fall26_Fall_ML/Project_Step_3_prepare_the_data/final_dataset_split/"
 
 # Create output folders
 os.makedirs(os.path.join(output_dir, "images/train"), exist_ok=True)
@@ -59,7 +59,7 @@ print(f"Val images: {sum(len(c) for c in val_chunks)}")
 
 # Define your dataset configuration
 dataset_config = {
-    "path": "/workspaces/Fall26_Fall_ML/Project_Step_3_prepare_the_data/dataset_split",
+    "path": "/workspaces/Fall26_Fall_ML/Project_Step_3_prepare_the_data/final_dataset",
     "train": "images/train",
     "val": "images/val",
     # {0: 'human', 1: 'bus', 2: 'semi'}

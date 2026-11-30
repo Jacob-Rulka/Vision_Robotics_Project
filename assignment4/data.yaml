@@ -1,4 +1,4 @@
-path: /workspaces/Fall26_Fall_ML/Project_Step_3_prepare_the_data/dataset_split
+path: /workspaces/Fall26_Fall_ML/Project_Step_3_prepare_the_data/final_dataset
 train: images/train
 val: images/val
 names:

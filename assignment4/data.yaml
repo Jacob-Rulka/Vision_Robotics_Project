@@ -1,0 +1,7 @@
+path: /workspaces/Fall26_Fall_ML/Project_Step_3_prepare_the_data/dataset_split
+train: images/train
+val: images/val
+names:
+  0: human
+  1: bus
+  2: semi

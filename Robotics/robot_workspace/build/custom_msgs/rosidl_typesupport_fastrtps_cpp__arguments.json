@@ -1,0 +1,27 @@
+{
+  "package_name": "custom_msgs",
+  "output_dir": "/workspaces/Robotics/robot_workspace/build/custom_msgs/rosidl_typesupport_fastrtps_cpp/custom_msgs",
+  "template_dir": "/opt/ros/kilted/share/rosidl_typesupport_fastrtps_cpp/resource",
+  "idl_tuples": [
+    "/workspaces/Robotics/robot_workspace/build/custom_msgs/rosidl_adapter/custom_msgs:srv/MyTime.idl"
+  ],
+  "ros_interface_dependencies": [
+    "service_msgs:/opt/ros/kilted/share/service_msgs/msg/ServiceEventInfo.idl",
+    "builtin_interfaces:/opt/ros/kilted/share/builtin_interfaces/msg/Duration.idl",
+    "builtin_interfaces:/opt/ros/kilted/share/builtin_interfaces/msg/Time.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/kilted/lib/rosidl_typesupport_fastrtps_cpp/rosidl_typesupport_fastrtps_cpp",
+    "/opt/ros/kilted/lib/python3.12/site-packages/rosidl_typesupport_fastrtps_cpp/__init__.py",
+    "/opt/ros/kilted/share/rosidl_typesupport_fastrtps_cpp/resource/idl__rosidl_typesupport_fastrtps_cpp.hpp.em",
+    "/opt/ros/kilted/share/rosidl_typesupport_fastrtps_cpp/resource/idl__type_support.cpp.em",
+    "/opt/ros/kilted/share/rosidl_typesupport_fastrtps_cpp/resource/msg__rosidl_typesupport_fastrtps_cpp.hpp.em",
+    "/opt/ros/kilted/share/rosidl_typesupport_fastrtps_cpp/resource/msg__type_support.cpp.em",
+    "/opt/ros/kilted/share/rosidl_typesupport_fastrtps_cpp/resource/srv__rosidl_typesupport_fastrtps_cpp.hpp.em",
+    "/opt/ros/kilted/share/rosidl_typesupport_fastrtps_cpp/resource/srv__type_support.cpp.em",
+    "/workspaces/Robotics/robot_workspace/build/custom_msgs/rosidl_adapter/custom_msgs/srv/MyTime.idl",
+    "/opt/ros/kilted/share/service_msgs/msg/ServiceEventInfo.idl",
+    "/opt/ros/kilted/share/builtin_interfaces/msg/Duration.idl",
+    "/opt/ros/kilted/share/builtin_interfaces/msg/Time.idl"
+  ]
+}

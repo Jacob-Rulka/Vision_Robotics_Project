@@ -1,0 +1,23 @@
+[0.069s] Invoking command in '/workspaces/Robotics/robot_workspace/build/custom_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake /workspaces/Robotics/robot_workspace/src/custom_msgs -DCMAKE_INSTALL_PREFIX=/workspaces/Robotics/robot_workspace/install/custom_msgs
+[0.186s] -- Found ament_cmake: 2.7.5 (/opt/ros/kilted/share/ament_cmake/cmake)
+[1.211s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[1.211s]   By not providing "Findrosidl_generate_interfaces.cmake" in
+[1.214s]   CMAKE_MODULE_PATH this project has asked CMake to find a package
+[1.215s]   configuration file provided by "rosidl_generate_interfaces", but CMake did
+[1.215s]   not find one.
+[1.215s] 
+[1.215s]   Could not find a package configuration file provided by
+[1.215s]   "rosidl_generate_interfaces" with any of the following names:
+[1.216s] 
+[1.216s]     rosidl_generate_interfacesConfig.cmake
+[1.217s]     rosidl_generate_interfaces-config.cmake
+[1.221s] 
+[1.221s]   Add the installation prefix of "rosidl_generate_interfaces" to
+[1.221s]   CMAKE_PREFIX_PATH or set "rosidl_generate_interfaces_DIR" to a directory
+[1.221s]   containing one of the above files.  If "rosidl_generate_interfaces"
+[1.221s]   provides a separate development package or SDK, be sure it has been
+[1.221s]   installed.
+[1.222s] 
+[1.222s] [0m
+[1.222s] -- Configuring incomplete, errors occurred!
+[1.229s] Invoked command in '/workspaces/Robotics/robot_workspace/build/custom_msgs' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake /workspaces/Robotics/robot_workspace/src/custom_msgs -DCMAKE_INSTALL_PREFIX=/workspaces/Robotics/robot_workspace/install/custom_msgs

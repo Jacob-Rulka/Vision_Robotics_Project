@@ -1,0 +1,25 @@
+[1.389s] Invoking command in '/workspaces/Robotics/robot_workspace/src/first_package': PYTHONPATH=/workspaces/Robotics/robot_workspace/build/first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/first_package build --build-base /workspaces/Robotics/robot_workspace/build/first_package/build install --record /workspaces/Robotics/robot_workspace/build/first_package/install.log --install-scripts $base/lib/first_package --single-version-externally-managed install_data
+[1.817s] running egg_info
+[1.835s] writing ../../build/first_package/first_package.egg-info/PKG-INFO
+[1.837s] writing dependency_links to ../../build/first_package/first_package.egg-info/dependency_links.txt
+[1.839s] writing entry points to ../../build/first_package/first_package.egg-info/entry_points.txt
+[1.840s] writing requirements to ../../build/first_package/first_package.egg-info/requires.txt
+[1.840s] writing top-level names to ../../build/first_package/first_package.egg-info/top_level.txt
+[1.883s] reading manifest file '../../build/first_package/first_package.egg-info/SOURCES.txt'
+[1.887s] writing manifest file '../../build/first_package/first_package.egg-info/SOURCES.txt'
+[1.890s] running build
+[1.890s] running build_py
+[1.893s] copying first_package/add_two_integers_client.py -> /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package
+[1.894s] running install
+[1.904s] running install_lib
+[1.936s] copying /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package/add_two_integers_client.py -> /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package
+[1.944s] byte-compiling /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package/add_two_integers_client.py to add_two_integers_client.cpython-312.pyc
+[1.950s] running install_data
+[1.953s] running install_egg_info
+[1.978s] removing '/workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package-0.0.0-py3.12.egg-info' (and everything under it)
+[1.980s] Copying ../../build/first_package/first_package.egg-info to /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package-0.0.0-py3.12.egg-info
+[1.996s] running install_scripts
+[2.174s] Installing add_two_integers script to /workspaces/Robotics/robot_workspace/install/first_package/lib/first_package
+[2.175s] Installing add_two_integers_client script to /workspaces/Robotics/robot_workspace/install/first_package/lib/first_package
+[2.175s] writing list of installed files to '/workspaces/Robotics/robot_workspace/build/first_package/install.log'
+[2.220s] Invoked command in '/workspaces/Robotics/robot_workspace/src/first_package' returned '0': PYTHONPATH=/workspaces/Robotics/robot_workspace/build/first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/first_package build --build-base /workspaces/Robotics/robot_workspace/build/first_package/build install --record /workspaces/Robotics/robot_workspace/build/first_package/install.log --install-scripts $base/lib/first_package --single-version-externally-managed install_data

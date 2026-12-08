@@ -1,0 +1,28 @@
+[1.445s] Invoking command in '/workspaces/Robotics/robot_workspace/src/camera_pkg': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/Robotics/robot_workspace/build/camera_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/camera_pkg/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_pkg build --build-base /workspaces/Robotics/robot_workspace/build/camera_pkg/build install --record /workspaces/Robotics/robot_workspace/build/camera_pkg/install.log --install-scripts $base/lib/camera_pkg --single-version-externally-managed install_data
+[1.879s] running egg_info
+[1.896s] writing ../../build/camera_pkg/camera_pkg.egg-info/PKG-INFO
+[1.904s] writing dependency_links to ../../build/camera_pkg/camera_pkg.egg-info/dependency_links.txt
+[1.904s] writing entry points to ../../build/camera_pkg/camera_pkg.egg-info/entry_points.txt
+[1.907s] writing requirements to ../../build/camera_pkg/camera_pkg.egg-info/requires.txt
+[1.907s] writing top-level names to ../../build/camera_pkg/camera_pkg.egg-info/top_level.txt
+[1.947s] reading manifest file '../../build/camera_pkg/camera_pkg.egg-info/SOURCES.txt'
+[1.949s] writing manifest file '../../build/camera_pkg/camera_pkg.egg-info/SOURCES.txt'
+[1.950s] running build
+[1.951s] running build_py
+[1.952s] copying camera_pkg/__init__.py -> /workspaces/Robotics/robot_workspace/build/camera_pkg/build/lib/camera_pkg
+[1.953s] copying camera_pkg/camera.py -> /workspaces/Robotics/robot_workspace/build/camera_pkg/build/lib/camera_pkg
+[1.954s] copying camera_pkg/py.typed -> /workspaces/Robotics/robot_workspace/build/camera_pkg/build/lib/camera_pkg
+[1.955s] running install
+[1.962s] running install_lib
+[1.984s] copying /workspaces/Robotics/robot_workspace/build/camera_pkg/build/lib/camera_pkg/camera.py -> /workspaces/Robotics/robot_workspace/install/camera_pkg/lib/python3.12/site-packages/camera_pkg
+[1.987s] byte-compiling /workspaces/Robotics/robot_workspace/install/camera_pkg/lib/python3.12/site-packages/camera_pkg/camera.py to camera.cpython-312.pyc
+[1.997s] running install_data
+[1.998s] copying resource/camera_pkg -> /workspaces/Robotics/robot_workspace/install/camera_pkg/share/ament_index/resource_index/packages
+[1.999s] copying package.xml -> /workspaces/Robotics/robot_workspace/install/camera_pkg/share/camera_pkg
+[2.000s] running install_egg_info
+[2.017s] removing '/workspaces/Robotics/robot_workspace/install/camera_pkg/lib/python3.12/site-packages/camera_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[2.018s] Copying ../../build/camera_pkg/camera_pkg.egg-info to /workspaces/Robotics/robot_workspace/install/camera_pkg/lib/python3.12/site-packages/camera_pkg-0.0.0-py3.12.egg-info
+[2.030s] running install_scripts
+[2.070s] Installing camera_node script to /workspaces/Robotics/robot_workspace/install/camera_pkg/lib/camera_pkg
+[2.071s] writing list of installed files to '/workspaces/Robotics/robot_workspace/build/camera_pkg/install.log'
+[2.102s] Invoked command in '/workspaces/Robotics/robot_workspace/src/camera_pkg' returned '0': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/Robotics/robot_workspace/build/camera_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/camera_pkg/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_pkg build --build-base /workspaces/Robotics/robot_workspace/build/camera_pkg/build install --record /workspaces/Robotics/robot_workspace/build/camera_pkg/install.log --install-scripts $base/lib/camera_pkg --single-version-externally-managed install_data

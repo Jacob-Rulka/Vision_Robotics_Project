@@ -1,0 +1,2 @@
+Invoking command in '/workspaces/Robotics/robot_workspace/build/custom_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake /workspaces/Robotics/robot_workspace/src/custom_msgs -DCMAKE_INSTALL_PREFIX=/workspaces/Robotics/robot_workspace/install/custom_msgs
+Invoked command in '/workspaces/Robotics/robot_workspace/build/custom_msgs' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake /workspaces/Robotics/robot_workspace/src/custom_msgs -DCMAKE_INSTALL_PREFIX=/workspaces/Robotics/robot_workspace/install/custom_msgs

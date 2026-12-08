@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from robot_interfaces/srv/AddTwoIntegers.srv
+// generated code does not contain a copyright notice
+
+
+module robot_interfaces {
+  module srv {
+    struct AddTwoIntegers_Request {
+      int64 operand_one;
+
+      int64 operand_two;
+    };
+    struct AddTwoIntegers_Response {
+      int64 total;
+    };
+  };
+};

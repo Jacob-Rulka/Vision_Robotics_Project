@@ -1,0 +1,23 @@
+[1.192s] Invoking command in '/workspaces/Robotics/robot_workspace/src/robot_bringup': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/perception_pkg:/workspaces/Robotics/robot_workspace/install/camera_pkg:/workspaces/Robotics/robot_workspace/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/Robotics/robot_workspace/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/robot_bringup/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/camera_pkg/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_bringup build --build-base /workspaces/Robotics/robot_workspace/build/robot_bringup/build install --record /workspaces/Robotics/robot_workspace/build/robot_bringup/install.log --install-scripts $base/lib/robot_bringup --single-version-externally-managed install_data
+[1.653s] running egg_info
+[1.672s] writing ../../build/robot_bringup/robot_bringup.egg-info/PKG-INFO
+[1.674s] writing dependency_links to ../../build/robot_bringup/robot_bringup.egg-info/dependency_links.txt
+[1.675s] writing requirements to ../../build/robot_bringup/robot_bringup.egg-info/requires.txt
+[1.675s] writing top-level names to ../../build/robot_bringup/robot_bringup.egg-info/top_level.txt
+[1.725s] reading manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+[1.727s] writing manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+[1.728s] running build
+[1.729s] running build_py
+[1.729s] copying robot_bringup/__init__.py -> /workspaces/Robotics/robot_workspace/build/robot_bringup/build/lib/robot_bringup
+[1.730s] copying robot_bringup/py.typed -> /workspaces/Robotics/robot_workspace/build/robot_bringup/build/lib/robot_bringup
+[1.734s] running install
+[1.741s] running install_lib
+[1.763s] running install_data
+[1.764s] copying resource/robot_bringup -> /workspaces/Robotics/robot_workspace/install/robot_bringup/share/ament_index/resource_index/packages
+[1.766s] copying package.xml -> /workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup
+[1.768s] copying launch/robot.launch.py -> /workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup/launch
+[1.771s] running install_egg_info
+[1.812s] Copying ../../build/robot_bringup/robot_bringup.egg-info to /workspaces/Robotics/robot_workspace/install/robot_bringup/lib/python3.12/site-packages/robot_bringup-0.0.1-py3.12.egg-info
+[1.835s] running install_scripts
+[1.893s] writing list of installed files to '/workspaces/Robotics/robot_workspace/build/robot_bringup/install.log'
+[1.921s] Invoked command in '/workspaces/Robotics/robot_workspace/src/robot_bringup' returned '0': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/perception_pkg:/workspaces/Robotics/robot_workspace/install/camera_pkg:/workspaces/Robotics/robot_workspace/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/Robotics/robot_workspace/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/robot_bringup/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/camera_pkg/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_bringup build --build-base /workspaces/Robotics/robot_workspace/build/robot_bringup/build install --record /workspaces/Robotics/robot_workspace/build/robot_bringup/install.log --install-scripts $base/lib/robot_bringup --single-version-externally-managed install_data

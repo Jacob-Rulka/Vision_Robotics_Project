@@ -1,0 +1,227 @@
+[0.063s] Invoking command in '/workspaces/Robotics/robot_workspace/build/custom_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --build /workspaces/Robotics/robot_workspace/build/custom_msgs -- -j12 -l12
+[0.327s] -- Found ament_cmake: 2.7.5 (/opt/ros/kilted/share/ament_cmake/cmake)
+[0.718s] -- Found rosidl_default_generators: 1.7.2 (/opt/ros/kilted/share/rosidl_default_generators/cmake)
+[0.725s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.773s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.814s] -- Found rosidl_adapter: 4.9.6 (/opt/ros/kilted/share/rosidl_adapter/cmake)
+[1.694s] -- Found ament_cmake_ros_core: 0.14.7 (/opt/ros/kilted/share/ament_cmake_ros_core/cmake)
+[2.102s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.630s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.354s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.523s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.525s] -- Found ament_lint_auto: 0.19.3 (/opt/ros/kilted/share/ament_lint_auto/cmake)
+[3.572s] -- Added test 'lint_cmake' to check CMake code style
+[3.580s] -- Added test 'xmllint' to check XML markup files
+[3.591s] -- Configuring done (3.3s)
+[3.857s] -- Generating done (0.2s)
+[3.922s] -- Build files have been written to: /workspaces/Robotics/robot_workspace/build/custom_msgs
+[4.310s] [  2%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[4.314s] [  5%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[4.399s] [  5%] Built target ament_cmake_python_copy_custom_msgs
+[4.715s] [  5%] Built target custom_msgs__rosidl_generator_type_description
+[4.839s] [  5%] Built target custom_msgs__rs
+[4.857s] [  8%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.922s] running egg_info
+[4.936s] writing custom_msgs.egg-info/PKG-INFO
+[4.939s] writing dependency_links to custom_msgs.egg-info/dependency_links.txt
+[4.944s] writing top-level names to custom_msgs.egg-info/top_level.txt
+[4.986s] [ 11%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.991s] reading manifest file 'custom_msgs.egg-info/SOURCES.txt'
+[4.993s] writing manifest file 'custom_msgs.egg-info/SOURCES.txt'
+[5.091s] [ 11%] Built target ament_cmake_python_build_custom_msgs_egg
+[5.552s] [ 11%] Built target custom_msgs__cpp
+[5.604s] [ 17%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/srv/detail/my_time__functions.c.o[0m
+[5.604s] [ 17%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/srv/detail/my_time__description.c.o[0m
+[5.606s] [ 20%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/srv/detail/my_time__type_support.c.o[0m
+[6.066s] [ 22%] [32m[1mLinking C shared library libcustom_msgs__rosidl_generator_c.so[0m
+[6.330s] [ 22%] Built target custom_msgs__rosidl_generator_c
+[6.454s] [ 28%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[6.454s] [ 28%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[6.457s] [ 31%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[6.462s] [ 34%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[6.473s] [ 40%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[6.476s] [ 40%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[7.091s] [ 42%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/srv/my_time__type_support.cpp.o[0m
+[7.093s] [ 45%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/srv/my_time__type_support.cpp.o[0m
+[7.151s] [ 48%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/srv/detail/my_time__type_support.c.o[0m
+[7.158s] [ 51%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/srv/detail/my_time__type_support.cpp.o[0m
+[7.192s] [ 54%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/srv/detail/dds_fastrtps/my_time__type_support.cpp.o[0m
+[7.202s] [ 57%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/srv/detail/my_time__type_support_c.cpp.o[0m
+[7.590s] [ 60%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_c.so[0m
+[7.631s] [ 62%] [32m[1mLinking C shared library libcustom_msgs__rosidl_typesupport_introspection_c.so[0m
+[7.901s] [ 62%] Built target custom_msgs__rosidl_typesupport_c
+[7.918s] [ 62%] Built target custom_msgs__rosidl_typesupport_introspection_c
+[8.220s] [ 65%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_cpp.so[0m
+[8.325s] [ 68%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[8.393s] [ 71%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[8.515s] [ 71%] Built target custom_msgs__rosidl_typesupport_cpp
+[8.562s] [ 74%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[8.626s] [ 74%] Built target custom_msgs__rosidl_typesupport_introspection_cpp
+[8.673s] [ 74%] Built target custom_msgs__rosidl_typesupport_fastrtps_c
+[8.850s] [ 74%] Built target custom_msgs__rosidl_typesupport_fastrtps_cpp
+[9.103s] [ 74%] Built target custom_msgs
+[9.356s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[9.960s] [ 77%] Built target custom_msgs__py
+[10.235s] [ 80%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/srv/_my_time_s.c.o[0m
+[10.842s] [ 82%] [32m[1mLinking C shared library libcustom_msgs__rosidl_generator_py.so[0m
+[11.099s] [ 82%] Built target custom_msgs__rosidl_generator_py
+[11.401s] [ 85%] [32mBuilding C object CMakeFiles/custom_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[11.404s] [ 88%] [32mBuilding C object CMakeFiles/custom_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[11.411s] [ 91%] [32mBuilding C object CMakeFiles/custom_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[11.934s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so[0m
+[11.934s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[11.949s] [100%] [32m[1mLinking C shared module rosidl_generator_py/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[12.202s] [100%] Built target custom_msgs_s__rosidl_typesupport_c
+[12.207s] [100%] Built target custom_msgs_s__rosidl_typesupport_fastrtps_c
+[12.217s] [100%] Built target custom_msgs_s__rosidl_typesupport_introspection_c
+[12.291s] Invoked command in '/workspaces/Robotics/robot_workspace/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --build /workspaces/Robotics/robot_workspace/build/custom_msgs -- -j12 -l12
+[12.370s] Invoking command in '/workspaces/Robotics/robot_workspace/build/custom_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --install /workspaces/Robotics/robot_workspace/build/custom_msgs
+[12.449s] -- Install configuration: ""
+[12.452s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/rosidl_interfaces/custom_msgs
+[12.453s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/srv/MyTime.json
+[12.456s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs
+[12.457s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+[12.458s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_generator_c__visibility_control.h
+[12.459s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv
+[12.460s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/my_time.h
+[12.460s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail
+[12.461s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.c
+[12.463s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__functions.h
+[12.465s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__struct.h
+[12.467s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__description.c
+[12.468s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__functions.c
+[12.470s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.h
+[12.471s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/library_path.sh
+[12.473s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/library_path.dsv
+[12.475s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_c.so
+[12.478s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_c.so" to ""
+[12.478s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs
+[12.478s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+[12.479s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[12.479s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv
+[12.480s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail
+[12.480s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__rosidl_typesupport_fastrtps_c.h
+[12.482s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_c.so
+[12.484s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[12.485s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs
+[12.485s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+[12.485s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[12.486s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv
+[12.486s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail
+[12.487s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.c
+[12.488s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__rosidl_typesupport_introspection_c.h
+[12.490s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_c.so
+[12.492s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_c.so" to ""
+[12.493s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_c.so
+[12.495s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_c.so" to ""
+[12.495s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs
+[12.495s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+[12.496s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[12.497s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv
+[12.497s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/my_time.hpp
+[12.499s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail
+[12.500s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.hpp
+[12.501s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__struct.hpp
+[12.502s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__builder.hpp
+[12.504s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__traits.hpp
+[12.505s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs
+[12.506s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+[12.506s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[12.507s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv
+[12.507s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail
+[12.508s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__rosidl_typesupport_fastrtps_cpp.hpp
+[12.509s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/dds_fastrtps
+[12.510s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so
+[12.512s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[12.512s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs
+[12.513s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv
+[12.513s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail
+[12.514s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.cpp
+[12.515s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__rosidl_typesupport_introspection_cpp.hpp
+[12.517s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_cpp.so
+[12.519s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[12.520s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_cpp.so
+[12.523s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_cpp.so" to ""
+[12.523s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/pythonpath.sh
+[12.523s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/pythonpath.dsv
+[12.523s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info
+[12.524s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[12.525s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[12.527s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[12.528s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[12.530s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs
+[12.531s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so
+[12.532s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/__init__.py
+[12.533s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[12.535s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[12.536s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_c.c
+[12.538s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so
+[12.539s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so
+[12.541s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv
+[12.541s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/_my_time_s.c
+[12.542s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/_my_time.py
+[12.544s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/__init__.py
+[12.712s] Listing '/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs'...
+[12.712s] Compiling '/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/__init__.py'...
+[12.712s] Listing '/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv'...
+[12.712s] Compiling '/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/__init__.py'...
+[12.712s] Compiling '/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/_my_time.py'...
+[12.726s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so
+[12.728s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[12.729s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so
+[12.731s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[12.731s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so
+[12.734s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so" to ""
+[12.735s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_py.so
+[12.737s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_py.so" to ""
+[12.737s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/rust_packages/custom_msgs
+[12.738s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust
+[12.738s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/Cargo.toml
+[12.739s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/build.rs
+[12.741s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src
+[12.741s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src/lib.rs
+[12.743s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src/srv.rs
+[12.745s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src/srv
+[12.745s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src/srv/rmw.rs
+[12.747s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/srv/MyTime.idl
+[12.748s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/srv/MyTime.srv
+[12.750s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/package_run_dependencies/custom_msgs
+[12.750s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/parent_prefix_path/custom_msgs
+[12.750s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.sh
+[12.751s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.dsv
+[12.751s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/path.sh
+[12.751s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/path.dsv
+[12.752s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/local_setup.bash
+[12.752s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/local_setup.sh
+[12.752s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/local_setup.zsh
+[12.753s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/local_setup.dsv
+[12.753s] -- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/package.dsv
+[12.755s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/packages/custom_msgs
+[12.756s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cExport.cmake
+[12.756s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cExport-noconfig.cmake
+[12.757s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[12.757s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[12.758s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cExport.cmake
+[12.758s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[12.759s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cExport.cmake
+[12.759s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[12.760s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cppExport.cmake
+[12.760s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[12.761s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[12.761s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[12.761s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[12.762s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cppExport.cmake
+[12.762s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[12.763s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_pyExport.cmake
+[12.764s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_pyExport-noconfig.cmake
+[12.764s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake-extras.cmake
+[12.764s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[12.765s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[12.765s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[12.765s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[12.766s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[12.766s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[12.767s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig.cmake
+[12.771s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig-version.cmake
+[12.771s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/package.xml
+[12.775s] Invoked command in '/workspaces/Robotics/robot_workspace/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --install /workspaces/Robotics/robot_workspace/build/custom_msgs

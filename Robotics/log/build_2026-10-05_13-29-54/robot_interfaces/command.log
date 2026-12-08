@@ -1,0 +1,4 @@
+Invoking command in '/workspaces/Robotics/build/robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --build /workspaces/Robotics/build/robot_interfaces -- -j12 -l12
+Invoked command in '/workspaces/Robotics/build/robot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --build /workspaces/Robotics/build/robot_interfaces -- -j12 -l12
+Invoking command in '/workspaces/Robotics/build/robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --install /workspaces/Robotics/build/robot_interfaces
+Invoked command in '/workspaces/Robotics/build/robot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --install /workspaces/Robotics/build/robot_interfaces

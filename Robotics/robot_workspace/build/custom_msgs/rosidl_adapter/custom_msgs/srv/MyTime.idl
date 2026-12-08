@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from custom_msgs/srv/MyTime.srv
+// generated code does not contain a copyright notice
+
+
+module custom_msgs {
+  module srv {
+    struct MyTime_Request {
+      sequence<int32> array;
+    };
+    struct MyTime_Response {
+      int32 average;
+    };
+  };
+};

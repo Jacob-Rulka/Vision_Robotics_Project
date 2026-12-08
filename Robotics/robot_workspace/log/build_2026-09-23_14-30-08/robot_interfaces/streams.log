@@ -1,0 +1,236 @@
+[0.461s] Invoking command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake /workspaces/Robotics/robot_workspace/src/robot_interfaces -DCMAKE_INSTALL_PREFIX=/workspaces/Robotics/robot_workspace/install/robot_interfaces
+[1.178s] -- The C compiler identification is GNU 13.3.0
+[1.702s] -- The CXX compiler identification is GNU 13.3.0
+[1.848s] -- Detecting C compiler ABI info
+[2.961s] -- Detecting C compiler ABI info - done
+[2.998s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.998s] -- Detecting C compile features
+[2.998s] -- Detecting C compile features - done
+[3.083s] -- Detecting CXX compiler ABI info
+[4.061s] -- Detecting CXX compiler ABI info - done
+[4.087s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.088s] -- Detecting CXX compile features
+[4.088s] -- Detecting CXX compile features - done
+[4.111s] -- Found ament_cmake: 2.7.5 (/opt/ros/kilted/share/ament_cmake/cmake)
+[4.913s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[5.198s] -- Found rosidl_default_generators: 1.7.2 (/opt/ros/kilted/share/rosidl_default_generators/cmake)
+[5.208s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.278s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.351s] -- Found rosidl_adapter: 4.9.6 (/opt/ros/kilted/share/rosidl_adapter/cmake)
+[8.013s] -- Found ament_cmake_ros_core: 0.14.7 (/opt/ros/kilted/share/ament_cmake_ros_core/cmake)
+[10.229s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[13.289s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[15.125s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[15.397s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[15.451s] -- Configuring done (14.9s)
+[15.687s] -- Generating done (0.2s)
+[15.757s] -- Build files have been written to: /workspaces/Robotics/robot_workspace/build/robot_interfaces
+[15.770s] Invoked command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake /workspaces/Robotics/robot_workspace/src/robot_interfaces -DCMAKE_INSTALL_PREFIX=/workspaces/Robotics/robot_workspace/install/robot_interfaces
+[15.776s] Invoking command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --build /workspaces/Robotics/robot_workspace/build/robot_interfaces -- -j12 -l12
+[16.365s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[16.406s] [  5%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[16.421s] [  5%] Built target ament_cmake_python_copy_robot_interfaces
+[16.826s] [  5%] Built target robot_interfaces__rosidl_generator_type_description
+[16.973s] [  8%] [34m[1mGenerating C code for ROS interfaces[0m
+[17.034s] running egg_info
+[17.036s] creating robot_interfaces.egg-info
+[17.052s] writing robot_interfaces.egg-info/PKG-INFO
+[17.053s] writing dependency_links to robot_interfaces.egg-info/dependency_links.txt
+[17.058s] writing top-level names to robot_interfaces.egg-info/top_level.txt
+[17.058s] writing manifest file 'robot_interfaces.egg-info/SOURCES.txt'
+[17.082s] [  8%] Built target robot_interfaces__rs
+[17.131s] reading manifest file 'robot_interfaces.egg-info/SOURCES.txt'
+[17.135s] writing manifest file 'robot_interfaces.egg-info/SOURCES.txt'
+[17.152s] [ 11%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[17.273s] [ 11%] Built target ament_cmake_python_build_robot_interfaces_egg
+[17.718s] [ 11%] Built target robot_interfaces__cpp
+[17.733s] [ 14%] [32mBuilding C object CMakeFiles/robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_interfaces/msg/detail/hardware_status__type_support.c.o[0m
+[17.739s] [ 17%] [32mBuilding C object CMakeFiles/robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_interfaces/msg/detail/hardware_status__description.c.o[0m
+[17.741s] [ 20%] [32mBuilding C object CMakeFiles/robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_interfaces/msg/detail/hardware_status__functions.c.o[0m
+[18.170s] [ 22%] [32m[1mLinking C shared library librobot_interfaces__rosidl_generator_c.so[0m
+[18.429s] [ 22%] Built target robot_interfaces__rosidl_generator_c
+[18.552s] [ 31%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[18.553s] [ 31%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[18.554s] [ 31%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[18.559s] [ 34%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[18.563s] [ 37%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[18.568s] [ 40%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[19.127s] [ 42%] [32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_interfaces/msg/hardware_status__type_support.cpp.o[0m
+[19.130s] [ 45%] [32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_interfaces/msg/hardware_status__type_support.cpp.o[0m
+[19.187s] [ 48%] [32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_interfaces/msg/detail/hardware_status__type_support.cpp.o[0m
+[19.204s] [ 51%] [32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_interfaces/msg/detail/dds_fastrtps/hardware_status__type_support.cpp.o[0m
+[19.212s] [ 54%] [32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_interfaces/msg/detail/hardware_status__type_support_c.cpp.o[0m
+[19.220s] [ 57%] [32mBuilding C object CMakeFiles/robot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_interfaces/msg/detail/hardware_status__type_support.c.o[0m
+[19.564s] [ 60%] [32m[1mLinking CXX shared library librobot_interfaces__rosidl_typesupport_c.so[0m
+[19.648s] [ 62%] [32m[1mLinking C shared library librobot_interfaces__rosidl_typesupport_introspection_c.so[0m
+[19.889s] [ 62%] Built target robot_interfaces__rosidl_typesupport_c
+[19.954s] [ 62%] Built target robot_interfaces__rosidl_typesupport_introspection_c
+[20.035s] [ 65%] [32m[1mLinking CXX shared library librobot_interfaces__rosidl_typesupport_cpp.so[0m
+[20.149s] [ 68%] [32m[1mLinking CXX shared library librobot_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[20.321s] [ 68%] Built target robot_interfaces__rosidl_typesupport_cpp
+[20.373s] [ 71%] [32m[1mLinking CXX shared library librobot_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[20.403s] [ 74%] [32m[1mLinking CXX shared library librobot_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[20.459s] [ 74%] Built target robot_interfaces__rosidl_typesupport_introspection_cpp
+[20.689s] [ 74%] Built target robot_interfaces__rosidl_typesupport_fastrtps_c
+[20.704s] [ 74%] Built target robot_interfaces__rosidl_typesupport_fastrtps_cpp
+[20.956s] [ 74%] Built target robot_interfaces
+[21.208s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[21.733s] [ 77%] Built target robot_interfaces__py
+[21.973s] [ 80%] [32mBuilding C object CMakeFiles/robot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robot_interfaces/msg/_hardware_status_s.c.o[0m
+[22.619s] [ 82%] [32m[1mLinking C shared library librobot_interfaces__rosidl_generator_py.so[0m
+[22.893s] [ 82%] Built target robot_interfaces__rosidl_generator_py
+[23.148s] [ 85%] [32mBuilding C object CMakeFiles/robot_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[23.152s] [ 88%] [32mBuilding C object CMakeFiles/robot_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[23.167s] [ 91%] [32mBuilding C object CMakeFiles/robot_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[23.662s] [ 94%] [32m[1mLinking C shared module rosidl_generator_py/robot_interfaces/robot_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[23.668s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/robot_interfaces/robot_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[23.686s] [100%] [32m[1mLinking C shared module rosidl_generator_py/robot_interfaces/robot_interfaces_s__rosidl_typesupport_c.so[0m
+[23.938s] [100%] Built target robot_interfaces_s__rosidl_typesupport_fastrtps_c
+[23.941s] [100%] Built target robot_interfaces_s__rosidl_typesupport_introspection_c
+[23.960s] [100%] Built target robot_interfaces_s__rosidl_typesupport_c
+[24.032s] Invoked command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --build /workspaces/Robotics/robot_workspace/build/robot_interfaces -- -j12 -l12
+[24.036s] Invoking command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --install /workspaces/Robotics/robot_workspace/build/robot_interfaces
+[24.112s] -- Install configuration: ""
+[24.115s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/rosidl_interfaces/robot_interfaces
+[24.119s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/msg/HardwareStatus.json
+[24.122s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces
+[24.123s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg
+[24.124s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_generator_c__visibility_control.h
+[24.126s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/hardware_status.h
+[24.127s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail
+[24.128s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__struct.h
+[24.130s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__type_support.h
+[24.131s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__functions.c
+[24.132s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__functions.h
+[24.134s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__type_support.c
+[24.135s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__description.c
+[24.137s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/library_path.sh
+[24.139s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/library_path.dsv
+[24.141s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_generator_c.so
+[24.146s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_generator_c.so" to ""
+[24.146s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces
+[24.146s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg
+[24.147s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail
+[24.147s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__rosidl_typesupport_fastrtps_c.h
+[24.149s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[24.150s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_fastrtps_c.so
+[24.152s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[24.152s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces
+[24.153s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg
+[24.153s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail
+[24.154s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__rosidl_typesupport_introspection_c.h
+[24.155s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__type_support.c
+[24.157s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[24.158s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_introspection_c.so
+[24.160s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[24.161s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_c.so
+[24.163s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_c.so" to ""
+[24.163s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces
+[24.163s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg
+[24.164s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/hardware_status.hpp
+[24.165s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail
+[24.166s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__builder.hpp
+[24.167s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__traits.hpp
+[24.168s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__type_support.hpp
+[24.170s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__struct.hpp
+[24.171s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[24.172s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces
+[24.173s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg
+[24.173s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[24.174s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail
+[24.175s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__rosidl_typesupport_fastrtps_cpp.hpp
+[24.176s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/dds_fastrtps
+[24.177s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[24.179s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[24.180s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces
+[24.180s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg
+[24.181s] -- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail
+[24.181s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__type_support.cpp
+[24.182s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__rosidl_typesupport_introspection_cpp.hpp
+[24.184s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_introspection_cpp.so
+[24.186s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[24.186s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_cpp.so
+[24.188s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_cpp.so" to ""
+[24.189s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/pythonpath.sh
+[24.190s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/pythonpath.dsv
+[24.192s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.0.0-py3.12.egg-info
+[24.193s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[24.194s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[24.196s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[24.197s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[24.199s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces
+[24.200s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_c.c
+[24.201s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg
+[24.202s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/_hardware_status.py
+[24.203s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/_hardware_status_s.c
+[24.205s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/__init__.py
+[24.206s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/__init__.py
+[24.207s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[24.209s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_c.so
+[24.211s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[24.212s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[24.213s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_introspection_c.so
+[24.382s] Listing '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces'...
+[24.382s] Compiling '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/__init__.py'...
+[24.383s] Listing '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg'...
+[24.383s] Compiling '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/__init__.py'...
+[24.383s] Compiling '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/_hardware_status.py'...
+[24.403s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[24.405s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""
+[24.405s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_introspection_c.so
+[24.407s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_introspection_c.so" to ""
+[24.408s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_c.so
+[24.416s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_c.so" to ""
+[24.416s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_generator_py.so
+[24.419s] -- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_generator_py.so" to ""
+[24.419s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/rust_packages/robot_interfaces
+[24.421s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust
+[24.422s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/Cargo.toml
+[24.423s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/build.rs
+[24.425s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src
+[24.425s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src/msg
+[24.426s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src/msg/rmw.rs
+[24.427s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src/lib.rs
+[24.429s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src/msg.rs
+[24.431s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/msg/HardwareStatus.idl
+[24.433s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/message/HardwareStatus.msg
+[24.434s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/package_run_dependencies/robot_interfaces
+[24.436s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/parent_prefix_path/robot_interfaces
+[24.438s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/ament_prefix_path.sh
+[24.439s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/ament_prefix_path.dsv
+[24.440s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/path.sh
+[24.442s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/path.dsv
+[24.443s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/local_setup.bash
+[24.445s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/local_setup.sh
+[24.446s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/local_setup.zsh
+[24.448s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/local_setup.dsv
+[24.449s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.dsv
+[24.451s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/packages/robot_interfaces
+[24.453s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_cExport.cmake
+[24.455s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_cExport-noconfig.cmake
+[24.459s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[24.461s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[24.463s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[24.464s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[24.466s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_cExport.cmake
+[24.467s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[24.470s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_cppExport.cmake
+[24.471s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[24.473s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[24.474s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[24.477s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[24.478s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_cppExport.cmake
+[24.480s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[24.481s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_pyExport.cmake
+[24.483s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[24.485s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/rosidl_cmake-extras.cmake
+[24.486s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[24.488s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[24.489s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[24.491s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[24.492s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[24.494s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[24.495s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfacesConfig.cmake
+[24.497s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfacesConfig-version.cmake
+[24.498s] -- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.xml
+[24.508s] Invoked command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --install /workspaces/Robotics/robot_workspace/build/robot_interfaces

@@ -1,0 +1,53 @@
+[1.533s] Invoking command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[1.605s] UpdateCTestConfiguration  from :/workspaces/Robotics/robot_workspace/build/robot_interfaces/CTestConfiguration.ini
+[1.608s] Parse Config file:/workspaces/Robotics/robot_workspace/build/robot_interfaces/CTestConfiguration.ini
+[1.609s]    Site: 0b18ec296121
+[1.611s]    Build name: (empty)
+[1.625s]  Add coverage exclude regular expressions.
+[1.627s] Create new tag: 20261208-2222 - Experimental
+[1.630s] UpdateCTestConfiguration  from :/workspaces/Robotics/robot_workspace/build/robot_interfaces/CTestConfiguration.ini
+[1.631s] Parse Config file:/workspaces/Robotics/robot_workspace/build/robot_interfaces/CTestConfiguration.ini
+[1.633s] Test project /workspaces/Robotics/robot_workspace/build/robot_interfaces
+[1.634s] Constructing a list of tests
+[1.641s] Done constructing a list of tests
+[1.642s] Updating test list for fixtures
+[1.642s] Added 0 tests to meet fixture requirements
+[1.643s] Checking test dependency graph...
+[1.644s] Checking test dependency graph end
+[1.648s] test 1
+[1.648s]     Start 1: lint_cmake
+[1.650s] 
+[1.650s] 1: Test command: /usr/bin/python3 "-u" "/opt/ros/kilted/share/ament_cmake_test/cmake/run_test.py" "/workspaces/Robotics/robot_workspace/build/robot_interfaces/test_results/robot_interfaces/lint_cmake.xunit.xml" "--package-name" "robot_interfaces" "--output-file" "/workspaces/Robotics/robot_workspace/build/robot_interfaces/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/kilted/bin/ament_lint_cmake" "--xunit-file" "/workspaces/Robotics/robot_workspace/build/robot_interfaces/test_results/robot_interfaces/lint_cmake.xunit.xml"
+[1.651s] 1: Working Directory: /workspaces/Robotics/robot_workspace/src/robot_interfaces
+[1.651s] 1: Test timeout computed to be: 60
+[1.900s] 1: -- run_test.py: invoking following command in '/workspaces/Robotics/robot_workspace/src/robot_interfaces':
+[1.900s] 1:  - /opt/ros/kilted/bin/ament_lint_cmake --xunit-file /workspaces/Robotics/robot_workspace/build/robot_interfaces/test_results/robot_interfaces/lint_cmake.xunit.xml
+[2.153s] 1: 
+[2.153s] 1: No problems found
+[2.172s] 1: -- run_test.py: return code 0
+[2.173s] 1: -- run_test.py: verify result file '/workspaces/Robotics/robot_workspace/build/robot_interfaces/test_results/robot_interfaces/lint_cmake.xunit.xml'
+[2.205s] 1/2 Test #1: lint_cmake .......................   Passed    0.55 sec
+[2.208s] test 2
+[2.208s]     Start 2: xmllint
+[2.208s] 
+[2.209s] 2: Test command: /usr/bin/python3 "-u" "/opt/ros/kilted/share/ament_cmake_test/cmake/run_test.py" "/workspaces/Robotics/robot_workspace/build/robot_interfaces/test_results/robot_interfaces/xmllint.xunit.xml" "--package-name" "robot_interfaces" "--output-file" "/workspaces/Robotics/robot_workspace/build/robot_interfaces/ament_xmllint/xmllint.txt" "--command" "/opt/ros/kilted/bin/ament_xmllint" "--xunit-file" "/workspaces/Robotics/robot_workspace/build/robot_interfaces/test_results/robot_interfaces/xmllint.xunit.xml"
+[2.209s] 2: Working Directory: /workspaces/Robotics/robot_workspace/src/robot_interfaces
+[2.209s] 2: Test timeout computed to be: 60
+[2.408s] 2: -- run_test.py: invoking following command in '/workspaces/Robotics/robot_workspace/src/robot_interfaces':
+[2.408s] 2:  - /opt/ros/kilted/bin/ament_xmllint --xunit-file /workspaces/Robotics/robot_workspace/build/robot_interfaces/test_results/robot_interfaces/xmllint.xunit.xml
+[2.981s] 2: File 'package.xml' is valid
+[2.981s] 2: 
+[2.982s] 2: No problems found
+[3.010s] 2: -- run_test.py: return code 0
+[3.013s] 2: -- run_test.py: verify result file '/workspaces/Robotics/robot_workspace/build/robot_interfaces/test_results/robot_interfaces/xmllint.xunit.xml'
+[3.043s] 2/2 Test #2: xmllint ..........................   Passed    0.83 sec
+[3.049s] 
+[3.050s] 100% tests passed, 0 tests failed out of 2
+[3.055s] 
+[3.055s] Label Time Summary:
+[3.057s] lint_cmake    =   0.55 sec*proc (1 test)
+[3.062s] linter        =   1.38 sec*proc (2 tests)
+[3.063s] xmllint       =   0.83 sec*proc (1 test)
+[3.063s] 
+[3.064s] Total Test time (real) =   1.41 sec
+[3.079s] Invoked command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces' returned '0': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process

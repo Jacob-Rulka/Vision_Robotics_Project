@@ -1,0 +1,318 @@
+[0.168s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.169s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7ffffe1c6ab0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7ffffe3232f0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7ffffe3232f0>>, mixin_verb=('build',))
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.231s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/Gazebo.meta'
+[0.234s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastdds.meta'
+[0.237s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastrtps.meta'
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.241s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.241s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.241s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.241s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.241s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/workspaces/Robotics/robot_workspace'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_pkg) by extension 'ignore'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_pkg) by extension 'ignore_ament_install'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_pkg) by extensions ['colcon_pkg']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_pkg) by extension 'colcon_pkg'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_pkg) by extensions ['colcon_meta']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_pkg) by extension 'colcon_meta'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_pkg) by extensions ['ros']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_pkg) by extension 'ros'
+[0.288s] DEBUG:colcon.colcon_core.package_identification:Package 'src/camera_pkg' with type 'ros.ament_python' and name 'camera_pkg'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception_pkg) by extension 'ignore'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception_pkg) by extension 'ignore_ament_install'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception_pkg) by extensions ['colcon_pkg']
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception_pkg) by extension 'colcon_pkg'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception_pkg) by extensions ['colcon_meta']
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception_pkg) by extension 'colcon_meta'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception_pkg) by extensions ['ros']
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception_pkg) by extension 'ros'
+[0.290s] DEBUG:colcon.colcon_core.package_identification:Package 'src/perception_pkg' with type 'ros.ament_python' and name 'perception_pkg'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ignore'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ignore_ament_install'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['colcon_pkg']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'colcon_pkg'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['colcon_meta']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'colcon_meta'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['ros']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ros'
+[0.292s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_bringup' with type 'ros.ament_python' and name 'robot_bringup'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_interfaces) by extension 'ignore'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_interfaces) by extension 'ignore_ament_install'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_interfaces) by extensions ['colcon_pkg']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_interfaces) by extension 'colcon_pkg'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_interfaces) by extensions ['colcon_meta']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_interfaces) by extension 'colcon_meta'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_interfaces) by extensions ['ros']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_interfaces) by extension 'ros'
+[0.294s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_interfaces' with type 'ros.ament_cmake' and name 'robot_interfaces'
+[0.294s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.294s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.294s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.294s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.294s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_target' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.317s] DEBUG:colcon.colcon_core.verb:Building package 'robot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/Robotics/robot_workspace/build/robot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/Robotics/robot_workspace/install/robot_bringup', 'merge_install': False, 'path': '/workspaces/Robotics/robot_workspace/src/robot_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.318s] DEBUG:colcon.colcon_core.verb:Building package 'robot_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/Robotics/robot_workspace/build/robot_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/Robotics/robot_workspace/install/robot_interfaces', 'merge_install': False, 'path': '/workspaces/Robotics/robot_workspace/src/robot_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'camera_pkg' build argument 'cmake_args' from command line to 'None'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'camera_pkg' build argument 'cmake_target' from command line to 'None'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'camera_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'camera_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'camera_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'camera_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'camera_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'camera_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'camera_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.318s] DEBUG:colcon.colcon_core.verb:Building package 'camera_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/Robotics/robot_workspace/build/camera_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/Robotics/robot_workspace/install/camera_pkg', 'merge_install': False, 'path': '/workspaces/Robotics/robot_workspace/src/camera_pkg', 'symlink_install': True, 'test_result_base': None}
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'perception_pkg' build argument 'cmake_args' from command line to 'None'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'perception_pkg' build argument 'cmake_target' from command line to 'None'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'perception_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'perception_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'perception_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'perception_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'perception_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'perception_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'perception_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.319s] DEBUG:colcon.colcon_core.verb:Building package 'perception_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/Robotics/robot_workspace/build/perception_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/Robotics/robot_workspace/install/perception_pkg', 'merge_install': False, 'path': '/workspaces/Robotics/robot_workspace/src/perception_pkg', 'symlink_install': True, 'test_result_base': None}
+[0.319s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.323s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.326s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/Robotics/robot_workspace/src/robot_interfaces' with build type 'ament_cmake'
+[0.326s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/Robotics/robot_workspace/src/robot_interfaces'
+[0.329s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.329s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.329s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.338s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspaces/Robotics/robot_workspace/src/robot_bringup' with build type 'ament_python'
+[0.339s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_bringup', 'ament_prefix_path')
+[0.339s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup/hook/ament_prefix_path.ps1'
+[0.346s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup/hook/ament_prefix_path.dsv'
+[0.347s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup/hook/ament_prefix_path.sh'
+[0.349s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.349s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.403s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake /workspaces/Robotics/robot_workspace/src/robot_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/workspaces/Robotics/robot_workspace/install/robot_interfaces
+[0.800s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspaces/Robotics/robot_workspace/src/robot_bringup'
+[0.802s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.804s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.418s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_clib, saveopts, install_lib, sdist, bdist_rpm, setopt, easy_install, install, egg_info, build_py, editable_wheel, build_scripts, install_headers, install_scripts, build_ext, install_egg_info, bdist, install_data, clean, dist_info, bdist_dumb, symlink_data, alias, check, develop, bdist_wheel, bdist_egg, build, rotate
+[1.481s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake /workspaces/Robotics/robot_workspace/src/robot_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/workspaces/Robotics/robot_workspace/install/robot_interfaces
+[1.485s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --build /workspaces/Robotics/robot_workspace/build/robot_interfaces -- -j12 -l12
+[1.799s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --no-deps, --verbose, --user, --no-user-cfg, --prefix, --quiet, --install-dir, --help, --index-url
+[1.800s] INFO:colcon.colcon_core.task.python.build:No '--editable' capability in setuptools, falling back to full install
+[1.809s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/Robotics/robot_workspace/src/robot_bringup': PYTHONPATH=/workspaces/Robotics/robot_workspace/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/robot_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_bringup build --build-base /workspaces/Robotics/robot_workspace/build/robot_bringup/build install --record /workspaces/Robotics/robot_workspace/build/robot_bringup/install.log --install-scripts $base/lib/robot_bringup --single-version-externally-managed install_data
+[1.868s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --build /workspaces/Robotics/robot_workspace/build/robot_interfaces -- -j12 -l12
+[1.954s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --install /workspaces/Robotics/robot_workspace/build/robot_interfaces
+[2.429s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/Robotics/robot_workspace/src/robot_bringup' returned '0': PYTHONPATH=/workspaces/Robotics/robot_workspace/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/robot_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_bringup build --build-base /workspaces/Robotics/robot_workspace/build/robot_bringup/build install --record /workspaces/Robotics/robot_workspace/build/robot_bringup/install.log --install-scripts $base/lib/robot_bringup --single-version-externally-managed install_data
+[2.432s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_bringup' for CMake module files
+[2.433s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_bringup' for CMake config files
+[2.435s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_bringup/lib'
+[2.436s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_bringup/bin'
+[2.436s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_bringup/lib/pkgconfig/robot_bringup.pc'
+[2.436s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_bringup/lib/python3.12/site-packages'
+[2.436s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_bringup', 'pythonpath')
+[2.436s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup/hook/pythonpath.ps1'
+[2.437s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup/hook/pythonpath.dsv'
+[2.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup/hook/pythonpath.sh'
+[2.439s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_bringup/bin'
+[2.439s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_bringup)
+[2.439s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup/package.ps1'
+[2.441s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup/package.dsv'
+[2.442s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup/package.sh'
+[2.443s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup/package.bash'
+[2.444s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/robot_bringup/share/robot_bringup/package.zsh'
+[2.445s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/Robotics/robot_workspace/install/robot_bringup/share/colcon-core/packages/robot_bringup)
+[3.004s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_interfaces)
+[3.004s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces' for CMake module files
+[3.004s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/Robotics/robot_workspace/build/robot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --install /workspaces/Robotics/robot_workspace/build/robot_interfaces
+[3.010s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces' for CMake config files
+[3.016s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_interfaces', 'cmake_prefix_path')
+[3.016s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/cmake_prefix_path.ps1'
+[3.017s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/cmake_prefix_path.dsv'
+[3.018s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/cmake_prefix_path.sh'
+[3.019s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib'
+[3.019s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_interfaces', 'ld_library_path_lib')
+[3.019s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/ld_library_path_lib.ps1'
+[3.020s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/ld_library_path_lib.dsv'
+[3.020s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/ld_library_path_lib.sh'
+[3.021s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces/bin'
+[3.021s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/pkgconfig/robot_interfaces.pc'
+[3.021s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages'
+[3.021s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_interfaces', 'pythonpath')
+[3.022s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/pythonpath.ps1'
+[3.022s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/pythonpath.dsv'
+[3.023s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/pythonpath.sh'
+[3.023s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces/bin'
+[3.024s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.ps1'
+[3.024s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.dsv'
+[3.025s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.sh'
+[3.026s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.bash'
+[3.026s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.zsh'
+[3.027s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/colcon-core/packages/robot_interfaces)
+[3.028s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_interfaces)
+[3.028s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces' for CMake module files
+[3.030s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces' for CMake config files
+[3.034s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_interfaces', 'cmake_prefix_path')
+[3.034s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/cmake_prefix_path.ps1'
+[3.035s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/cmake_prefix_path.dsv'
+[3.035s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/cmake_prefix_path.sh'
+[3.036s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib'
+[3.036s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_interfaces', 'ld_library_path_lib')
+[3.037s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/ld_library_path_lib.ps1'
+[3.037s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/ld_library_path_lib.dsv'
+[3.038s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/ld_library_path_lib.sh'
+[3.038s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces/bin'
+[3.038s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/pkgconfig/robot_interfaces.pc'
+[3.039s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages'
+[3.039s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_interfaces', 'pythonpath')
+[3.039s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/pythonpath.ps1'
+[3.039s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/pythonpath.dsv'
+[3.040s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/hook/pythonpath.sh'
+[3.041s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/robot_interfaces/bin'
+[3.041s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.ps1'
+[3.042s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.dsv'
+[3.043s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.sh'
+[3.043s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.bash'
+[3.044s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.zsh'
+[3.044s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/colcon-core/packages/robot_interfaces)
+[3.045s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspaces/Robotics/robot_workspace/src/camera_pkg' with build type 'ament_python'
+[3.045s] Level 1:colcon.colcon_core.shell:create_environment_hook('camera_pkg', 'ament_prefix_path')
+[3.045s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/camera_pkg/share/camera_pkg/hook/ament_prefix_path.ps1'
+[3.047s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/Robotics/robot_workspace/install/camera_pkg/share/camera_pkg/hook/ament_prefix_path.dsv'
+[3.048s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/camera_pkg/share/camera_pkg/hook/ament_prefix_path.sh'
+[3.049s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.049s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.054s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspaces/Robotics/robot_workspace/src/perception_pkg' with build type 'ament_python'
+[3.056s] Level 1:colcon.colcon_core.shell:create_environment_hook('perception_pkg', 'ament_prefix_path')
+[3.056s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg/hook/ament_prefix_path.ps1'
+[3.058s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg/hook/ament_prefix_path.dsv'
+[3.058s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg/hook/ament_prefix_path.sh'
+[3.059s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.059s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.474s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspaces/Robotics/robot_workspace/src/camera_pkg'
+[3.475s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.475s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.844s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspaces/Robotics/robot_workspace/src/perception_pkg'
+[3.844s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.844s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.454s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_clib, saveopts, install_lib, sdist, bdist_rpm, setopt, easy_install, install, egg_info, build_py, editable_wheel, build_scripts, install_headers, install_scripts, build_ext, install_egg_info, bdist, install_data, clean, dist_info, bdist_dumb, symlink_data, alias, check, develop, bdist_wheel, bdist_egg, build, rotate
+[4.507s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_clib, saveopts, install_lib, sdist, bdist_rpm, setopt, easy_install, install, egg_info, build_py, editable_wheel, build_scripts, install_headers, install_scripts, build_ext, install_egg_info, bdist, install_data, clean, dist_info, bdist_dumb, symlink_data, alias, check, develop, bdist_wheel, bdist_egg, build, rotate
+[4.856s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --no-deps, --verbose, --user, --no-user-cfg, --prefix, --quiet, --install-dir, --help, --index-url
+[4.856s] INFO:colcon.colcon_core.task.python.build:No '--editable' capability in setuptools, falling back to full install
+[4.863s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/Robotics/robot_workspace/src/camera_pkg': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/Robotics/robot_workspace/build/camera_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/camera_pkg/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_pkg build --build-base /workspaces/Robotics/robot_workspace/build/camera_pkg/build install --record /workspaces/Robotics/robot_workspace/build/camera_pkg/install.log --install-scripts $base/lib/camera_pkg --single-version-externally-managed install_data
+[4.907s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --no-deps, --verbose, --user, --no-user-cfg, --prefix, --quiet, --install-dir, --help, --index-url
+[4.909s] INFO:colcon.colcon_core.task.python.build:No '--editable' capability in setuptools, falling back to full install
+[4.925s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/Robotics/robot_workspace/src/perception_pkg': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/Robotics/robot_workspace/build/perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/perception_pkg build --build-base /workspaces/Robotics/robot_workspace/build/perception_pkg/build install --record /workspaces/Robotics/robot_workspace/build/perception_pkg/install.log --install-scripts $base/lib/perception_pkg --single-version-externally-managed install_data
+[5.495s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/camera_pkg' for CMake module files
+[5.497s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/Robotics/robot_workspace/src/camera_pkg' returned '0': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/Robotics/robot_workspace/build/camera_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/camera_pkg/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_pkg build --build-base /workspaces/Robotics/robot_workspace/build/camera_pkg/build install --record /workspaces/Robotics/robot_workspace/build/camera_pkg/install.log --install-scripts $base/lib/camera_pkg --single-version-externally-managed install_data
+[5.499s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/camera_pkg' for CMake config files
+[5.503s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/camera_pkg/lib'
+[5.503s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/camera_pkg/bin'
+[5.503s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/camera_pkg/lib/pkgconfig/camera_pkg.pc'
+[5.504s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/camera_pkg/lib/python3.12/site-packages'
+[5.504s] Level 1:colcon.colcon_core.shell:create_environment_hook('camera_pkg', 'pythonpath')
+[5.504s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/camera_pkg/share/camera_pkg/hook/pythonpath.ps1'
+[5.505s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/Robotics/robot_workspace/install/camera_pkg/share/camera_pkg/hook/pythonpath.dsv'
+[5.506s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/camera_pkg/share/camera_pkg/hook/pythonpath.sh'
+[5.507s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/camera_pkg/bin'
+[5.507s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(camera_pkg)
+[5.508s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/camera_pkg/share/camera_pkg/package.ps1'
+[5.509s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/Robotics/robot_workspace/install/camera_pkg/share/camera_pkg/package.dsv'
+[5.509s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/camera_pkg/share/camera_pkg/package.sh'
+[5.510s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/camera_pkg/share/camera_pkg/package.bash'
+[5.511s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/camera_pkg/share/camera_pkg/package.zsh'
+[5.511s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/Robotics/robot_workspace/install/camera_pkg/share/colcon-core/packages/camera_pkg)
+[5.548s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/perception_pkg' for CMake module files
+[5.548s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/Robotics/robot_workspace/src/perception_pkg' returned '0': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/Robotics/robot_workspace/build/perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/perception_pkg build --build-base /workspaces/Robotics/robot_workspace/build/perception_pkg/build install --record /workspaces/Robotics/robot_workspace/build/perception_pkg/install.log --install-scripts $base/lib/perception_pkg --single-version-externally-managed install_data
+[5.550s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/perception_pkg' for CMake config files
+[5.553s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/perception_pkg/lib'
+[5.553s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/perception_pkg/bin'
+[5.553s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/perception_pkg/lib/pkgconfig/perception_pkg.pc'
+[5.553s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages'
+[5.554s] Level 1:colcon.colcon_core.shell:create_environment_hook('perception_pkg', 'pythonpath')
+[5.554s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg/hook/pythonpath.ps1'
+[5.555s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg/hook/pythonpath.dsv'
+[5.556s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg/hook/pythonpath.sh'
+[5.557s] Level 1:colcon.colcon_core.environment:checking '/workspaces/Robotics/robot_workspace/install/perception_pkg/bin'
+[5.557s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(perception_pkg)
+[5.557s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg/package.ps1'
+[5.558s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg/package.dsv'
+[5.559s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg/package.sh'
+[5.560s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg/package.bash'
+[5.560s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg/package.zsh'
+[5.561s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/Robotics/robot_workspace/install/perception_pkg/share/colcon-core/packages/perception_pkg)
+[5.562s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[5.562s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[5.563s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[5.564s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[5.576s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[5.576s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[5.576s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[5.577s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[5.579s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.NotSupported: Unable to autolaunch a dbus-daemon without a $DISPLAY for X11
+[5.579s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[5.579s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/Robotics/robot_workspace/install/local_setup.ps1'
+[5.581s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/Robotics/robot_workspace/install/_local_setup_util_ps1.py'
+[5.583s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/Robotics/robot_workspace/install/setup.ps1'
+[5.585s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/Robotics/robot_workspace/install/local_setup.sh'
+[5.586s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/Robotics/robot_workspace/install/_local_setup_util_sh.py'
+[5.586s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/Robotics/robot_workspace/install/setup.sh'
+[5.588s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/Robotics/robot_workspace/install/local_setup.bash'
+[5.589s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/Robotics/robot_workspace/install/setup.bash'
+[5.590s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/Robotics/robot_workspace/install/local_setup.zsh'
+[5.591s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/Robotics/robot_workspace/install/setup.zsh'

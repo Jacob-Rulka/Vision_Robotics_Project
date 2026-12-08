@@ -1,0 +1,6 @@
+Invoking command in '/workspaces/Robotics/build/custom_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake /workspaces/Robotics/robot_workspace/src/custom_msgs -DCMAKE_INSTALL_PREFIX=/workspaces/Robotics/install/custom_msgs
+Invoked command in '/workspaces/Robotics/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake /workspaces/Robotics/robot_workspace/src/custom_msgs -DCMAKE_INSTALL_PREFIX=/workspaces/Robotics/install/custom_msgs
+Invoking command in '/workspaces/Robotics/build/custom_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --build /workspaces/Robotics/build/custom_msgs -- -j12 -l12
+Invoked command in '/workspaces/Robotics/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --build /workspaces/Robotics/build/custom_msgs -- -j12 -l12
+Invoking command in '/workspaces/Robotics/build/custom_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --install /workspaces/Robotics/build/custom_msgs
+Invoked command in '/workspaces/Robotics/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --install /workspaces/Robotics/build/custom_msgs

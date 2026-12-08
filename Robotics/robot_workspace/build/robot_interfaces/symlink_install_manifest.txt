@@ -1,0 +1,15 @@
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/package_run_dependencies/robot_interfaces
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/parent_prefix_path/robot_interfaces
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/ament_prefix_path.sh
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/ament_prefix_path.dsv
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/path.sh
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/path.dsv
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/local_setup.bash
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/local_setup.sh
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/local_setup.zsh
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/local_setup.dsv
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.dsv
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/packages/robot_interfaces
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfacesConfig.cmake
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfacesConfig-version.cmake
+/workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.xml

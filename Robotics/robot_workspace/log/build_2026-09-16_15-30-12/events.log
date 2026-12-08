@@ -1,0 +1,393 @@
+[0.000000] (-) TimerEvent: {}
+[0.001708] (custom_msgs) JobQueued: {'identifier': 'custom_msgs', 'dependencies': OrderedDict()}
+[0.003264] (first_package) JobQueued: {'identifier': 'first_package', 'dependencies': OrderedDict()}
+[0.003475] (custom_msgs) JobStarted: {'identifier': 'custom_msgs'}
+[0.012566] (first_package) JobStarted: {'identifier': 'first_package'}
+[0.053594] (custom_msgs) JobProgress: {'identifier': 'custom_msgs', 'progress': 'cmake'}
+[0.056285] (custom_msgs) JobProgress: {'identifier': 'custom_msgs', 'progress': 'build'}
+[0.060025] (custom_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspaces/Robotics/robot_workspace/build/custom_msgs', '--', '-j12', '-l12'], 'cwd': '/workspaces/Robotics/robot_workspace/build/custom_msgs', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '0b18ec296121', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/workspaces/Robotics', 'TERM_PROGRAM_VERSION': '1.137.0', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-4c69f0af-4a3b-4428-bc1e-67fbf99830af.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-c4aab862-6d95-4b7a-a996-e49a066a716a.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'UV_USE_IO_URING': '0', 'PATH': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-c4aab862-6d95-4b7a-a996-e49a066a716a.sock"]', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-44feafdbef846ff8.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/0d75e5c7d973eda02579d67f48b364b8/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-4bb5a808e4.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-c4aab862-6d95-4b7a-a996-e49a066a716a.sock', 'AMENT_PREFIX_PATH': '/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/Robotics/robot_workspace/build/custom_msgs', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted'}), 'shell': False}
+[0.098336] (-) TimerEvent: {}
+[0.199309] (-) TimerEvent: {}
+[0.300296] (-) TimerEvent: {}
+[0.328275] (custom_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 2.7.5 (/opt/ros/kilted/share/ament_cmake/cmake)\n'}
+[0.401289] (-) TimerEvent: {}
+[0.502346] (-) TimerEvent: {}
+[0.604311] (-) TimerEvent: {}
+[0.705647] (-) TimerEvent: {}
+[0.720153] (custom_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.7.2 (/opt/ros/kilted/share/rosidl_default_generators/cmake)\n'}
+[0.727799] (custom_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.776476] (custom_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.806279] (-) TimerEvent: {}
+[0.817241] (custom_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.9.6 (/opt/ros/kilted/share/rosidl_adapter/cmake)\n'}
+[0.907532] (-) TimerEvent: {}
+[1.008284] (-) TimerEvent: {}
+[1.110286] (-) TimerEvent: {}
+[1.135097] (first_package) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/first_package', 'build', '--build-base', '/workspaces/Robotics/robot_workspace/build/first_package/build', 'install', '--record', '/workspaces/Robotics/robot_workspace/build/first_package/install.log', '--install-scripts', '$base/lib/first_package', '--single-version-externally-managed', 'install_data'], 'cwd': '/workspaces/Robotics/robot_workspace/src/first_package', 'env': {'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '0b18ec296121', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/workspaces/Robotics', 'TERM_PROGRAM_VERSION': '1.137.0', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-4c69f0af-4a3b-4428-bc1e-67fbf99830af.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-c4aab862-6d95-4b7a-a996-e49a066a716a.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'UV_USE_IO_URING': '0', 'PATH': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-c4aab862-6d95-4b7a-a996-e49a066a716a.sock"]', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-44feafdbef846ff8.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/0d75e5c7d973eda02579d67f48b364b8/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-4bb5a808e4.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-c4aab862-6d95-4b7a-a996-e49a066a716a.sock', 'AMENT_PREFIX_PATH': '/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/Robotics/robot_workspace/build/first_package', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/Robotics/robot_workspace/build/first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor'}, 'shell': False}
+[1.211288] (-) TimerEvent: {}
+[1.312287] (-) TimerEvent: {}
+[1.414344] (-) TimerEvent: {}
+[1.497581] (first_package) StdoutLine: {'line': b'running egg_info\n'}
+[1.510993] (first_package) StdoutLine: {'line': b'writing ../../build/first_package/first_package.egg-info/PKG-INFO\n'}
+[1.512619] (first_package) StdoutLine: {'line': b'writing dependency_links to ../../build/first_package/first_package.egg-info/dependency_links.txt\n'}
+[1.513444] (first_package) StdoutLine: {'line': b'writing entry points to ../../build/first_package/first_package.egg-info/entry_points.txt\n'}
+[1.514156] (first_package) StdoutLine: {'line': b'writing requirements to ../../build/first_package/first_package.egg-info/requires.txt\n'}
+[1.514596] (-) TimerEvent: {}
+[1.514847] (first_package) StdoutLine: {'line': b'writing top-level names to ../../build/first_package/first_package.egg-info/top_level.txt\n'}
+[1.551966] (first_package) StdoutLine: {'line': b"reading manifest file '../../build/first_package/first_package.egg-info/SOURCES.txt'\n"}
+[1.553582] (first_package) StdoutLine: {'line': b"writing manifest file '../../build/first_package/first_package.egg-info/SOURCES.txt'\n"}
+[1.554244] (first_package) StdoutLine: {'line': b'running build\n'}
+[1.554795] (first_package) StdoutLine: {'line': b'running build_py\n'}
+[1.555568] (first_package) StdoutLine: {'line': b'copying first_package/client_array.py -> /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package\n'}
+[1.556576] (first_package) StdoutLine: {'line': b'copying first_package/array_server.py -> /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package\n'}
+[1.558253] (first_package) StdoutLine: {'line': b'running install\n'}
+[1.565641] (first_package) StdoutLine: {'line': b'running install_lib\n'}
+[1.583820] (first_package) StdoutLine: {'line': b'copying /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package/client_array.py -> /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package\n'}
+[1.584957] (first_package) StdoutLine: {'line': b'copying /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package/array_server.py -> /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package\n'}
+[1.586337] (first_package) StdoutLine: {'line': b'byte-compiling /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package/client_array.py to client_array.cpython-312.pyc\n'}
+[1.591160] (first_package) StdoutLine: {'line': b'byte-compiling /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package/array_server.py to array_server.cpython-312.pyc\n'}
+[1.592478] (first_package) StdoutLine: {'line': b'running install_data\n'}
+[1.593014] (first_package) StdoutLine: {'line': b'copying launch/launch_array.launch.py -> /workspaces/Robotics/robot_workspace/install/first_package/share/first_package/launch\n'}
+[1.593926] (first_package) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.609040] (first_package) StdoutLine: {'line': b"removing '/workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[1.610818] (first_package) StdoutLine: {'line': b'Copying ../../build/first_package/first_package.egg-info to /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package-0.0.0-py3.12.egg-info\n'}
+[1.615272] (-) TimerEvent: {}
+[1.618305] (first_package) StdoutLine: {'line': b'running install_scripts\n'}
+[1.697010] (custom_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros_core: 0.14.7 (/opt/ros/kilted/share/ament_cmake_ros_core/cmake)\n'}
+[1.716469] (-) TimerEvent: {}
+[1.729170] (first_package) StdoutLine: {'line': b'Installing client_array script to /workspaces/Robotics/robot_workspace/install/first_package/lib/first_package\n'}
+[1.730142] (first_package) StdoutLine: {'line': b'Installing server_array script to /workspaces/Robotics/robot_workspace/install/first_package/lib/first_package\n'}
+[1.731286] (first_package) StdoutLine: {'line': b"writing list of installed files to '/workspaces/Robotics/robot_workspace/build/first_package/install.log'\n"}
+[1.759710] (first_package) CommandEnded: {'returncode': 0}
+[1.777997] (first_package) JobEnded: {'identifier': 'first_package', 'rc': 0}
+[1.817293] (-) TimerEvent: {}
+[1.918291] (-) TimerEvent: {}
+[2.020276] (-) TimerEvent: {}
+[2.105059] (custom_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.121275] (-) TimerEvent: {}
+[2.223283] (-) TimerEvent: {}
+[2.324287] (-) TimerEvent: {}
+[2.425300] (-) TimerEvent: {}
+[2.526287] (-) TimerEvent: {}
+[2.628316] (-) TimerEvent: {}
+[2.633033] (custom_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.729315] (-) TimerEvent: {}
+[2.831304] (-) TimerEvent: {}
+[2.932297] (-) TimerEvent: {}
+[3.033280] (-) TimerEvent: {}
+[3.135302] (-) TimerEvent: {}
+[3.236307] (-) TimerEvent: {}
+[3.337291] (-) TimerEvent: {}
+[3.357110] (custom_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[3.438287] (-) TimerEvent: {}
+[3.524185] (custom_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[3.528568] (custom_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.19.3 (/opt/ros/kilted/share/ament_lint_auto/cmake)\n'}
+[3.539308] (-) TimerEvent: {}
+[3.574819] (custom_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.583651] (custom_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.594167] (custom_msgs) StdoutLine: {'line': b'-- Configuring done (3.3s)\n'}
+[3.640287] (-) TimerEvent: {}
+[3.741722] (-) TimerEvent: {}
+[3.842296] (-) TimerEvent: {}
+[3.860016] (custom_msgs) StdoutLine: {'line': b'-- Generating done (0.2s)\n'}
+[3.925268] (custom_msgs) StdoutLine: {'line': b'-- Build files have been written to: /workspaces/Robotics/robot_workspace/build/custom_msgs\n'}
+[3.943308] (-) TimerEvent: {}
+[4.044289] (-) TimerEvent: {}
+[4.145298] (-) TimerEvent: {}
+[4.246294] (-) TimerEvent: {}
+[4.313513] (custom_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[4.317221] (custom_msgs) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[4.347290] (-) TimerEvent: {}
+[4.402027] (custom_msgs) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_custom_msgs\n'}
+[4.448296] (-) TimerEvent: {}
+[4.549284] (-) TimerEvent: {}
+[4.650277] (-) TimerEvent: {}
+[4.718449] (custom_msgs) StdoutLine: {'line': b'[  5%] Built target custom_msgs__rosidl_generator_type_description\n'}
+[4.751387] (-) TimerEvent: {}
+[4.838926] (custom_msgs) StdoutLine: {'line': b'[  5%] Built target custom_msgs__rs\n'}
+[4.852519] (-) TimerEvent: {}
+[4.860228] (custom_msgs) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[4.923356] (custom_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[4.938184] (custom_msgs) StdoutLine: {'line': b'writing custom_msgs.egg-info/PKG-INFO\n'}
+[4.942578] (custom_msgs) StdoutLine: {'line': b'writing dependency_links to custom_msgs.egg-info/dependency_links.txt\n'}
+[4.946780] (custom_msgs) StdoutLine: {'line': b'writing top-level names to custom_msgs.egg-info/top_level.txt\n'}
+[4.953231] (-) TimerEvent: {}
+[4.989706] (custom_msgs) StdoutLine: {'line': b'[ 11%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[4.993580] (custom_msgs) StdoutLine: {'line': b"reading manifest file 'custom_msgs.egg-info/SOURCES.txt'\n"}
+[4.994832] (custom_msgs) StdoutLine: {'line': b"writing manifest file 'custom_msgs.egg-info/SOURCES.txt'\n"}
+[5.057312] (-) TimerEvent: {}
+[5.093288] (custom_msgs) StdoutLine: {'line': b'[ 11%] Built target ament_cmake_python_build_custom_msgs_egg\n'}
+[5.158278] (-) TimerEvent: {}
+[5.259281] (-) TimerEvent: {}
+[5.362281] (-) TimerEvent: {}
+[5.463328] (-) TimerEvent: {}
+[5.553283] (custom_msgs) StdoutLine: {'line': b'[ 11%] Built target custom_msgs__cpp\n'}
+[5.564240] (-) TimerEvent: {}
+[5.606906] (custom_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/srv/detail/my_time__functions.c.o\x1b[0m\n'}
+[5.607291] (custom_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/srv/detail/my_time__description.c.o\x1b[0m\n'}
+[5.609355] (custom_msgs) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/srv/detail/my_time__type_support.c.o\x1b[0m\n'}
+[5.665288] (-) TimerEvent: {}
+[5.767284] (-) TimerEvent: {}
+[5.868286] (-) TimerEvent: {}
+[5.969787] (-) TimerEvent: {}
+[6.066366] (custom_msgs) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking C shared library libcustom_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[6.070216] (-) TimerEvent: {}
+[6.171321] (-) TimerEvent: {}
+[6.272304] (-) TimerEvent: {}
+[6.333521] (custom_msgs) StdoutLine: {'line': b'[ 22%] Built target custom_msgs__rosidl_generator_c\n'}
+[6.373422] (-) TimerEvent: {}
+[6.456968] (custom_msgs) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.457603] (custom_msgs) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.460482] (custom_msgs) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.465162] (custom_msgs) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[6.474295] (-) TimerEvent: {}
+[6.476029] (custom_msgs) StdoutLine: {'line': b'[ 40%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.479270] (custom_msgs) StdoutLine: {'line': b'[ 40%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[6.575410] (-) TimerEvent: {}
+[6.676287] (-) TimerEvent: {}
+[6.780285] (-) TimerEvent: {}
+[6.883291] (-) TimerEvent: {}
+[6.984291] (-) TimerEvent: {}
+[7.085291] (-) TimerEvent: {}
+[7.094014] (custom_msgs) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/srv/my_time__type_support.cpp.o\x1b[0m\n'}
+[7.096540] (custom_msgs) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/srv/my_time__type_support.cpp.o\x1b[0m\n'}
+[7.154631] (custom_msgs) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/srv/detail/my_time__type_support.c.o\x1b[0m\n'}
+[7.161444] (custom_msgs) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/srv/detail/my_time__type_support.cpp.o\x1b[0m\n'}
+[7.186913] (-) TimerEvent: {}
+[7.195235] (custom_msgs) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/srv/detail/dds_fastrtps/my_time__type_support.cpp.o\x1b[0m\n'}
+[7.205359] (custom_msgs) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/srv/detail/my_time__type_support_c.cpp.o\x1b[0m\n'}
+[7.287297] (-) TimerEvent: {}
+[7.388395] (-) TimerEvent: {}
+[7.489291] (-) TimerEvent: {}
+[7.590465] (-) TimerEvent: {}
+[7.592825] (custom_msgs) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[7.634284] (custom_msgs) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking C shared library libcustom_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[7.691292] (-) TimerEvent: {}
+[7.792297] (-) TimerEvent: {}
+[7.893314] (-) TimerEvent: {}
+[7.902585] (custom_msgs) StdoutLine: {'line': b'[ 62%] Built target custom_msgs__rosidl_typesupport_c\n'}
+[7.921751] (custom_msgs) StdoutLine: {'line': b'[ 62%] Built target custom_msgs__rosidl_typesupport_introspection_c\n'}
+[7.994288] (-) TimerEvent: {}
+[8.096314] (-) TimerEvent: {}
+[8.198312] (-) TimerEvent: {}
+[8.222368] (custom_msgs) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[8.299294] (-) TimerEvent: {}
+[8.328256] (custom_msgs) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[8.396023] (custom_msgs) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[8.400230] (-) TimerEvent: {}
+[8.501290] (-) TimerEvent: {}
+[8.518458] (custom_msgs) StdoutLine: {'line': b'[ 71%] Built target custom_msgs__rosidl_typesupport_cpp\n'}
+[8.565095] (custom_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[8.602290] (-) TimerEvent: {}
+[8.625833] (custom_msgs) StdoutLine: {'line': b'[ 74%] Built target custom_msgs__rosidl_typesupport_introspection_cpp\n'}
+[8.676333] (custom_msgs) StdoutLine: {'line': b'[ 74%] Built target custom_msgs__rosidl_typesupport_fastrtps_c\n'}
+[8.703367] (-) TimerEvent: {}
+[8.804286] (-) TimerEvent: {}
+[8.853297] (custom_msgs) StdoutLine: {'line': b'[ 74%] Built target custom_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[8.905293] (-) TimerEvent: {}
+[9.006307] (-) TimerEvent: {}
+[9.104283] (custom_msgs) StdoutLine: {'line': b'[ 74%] Built target custom_msgs\n'}
+[9.106400] (-) TimerEvent: {}
+[9.207278] (-) TimerEvent: {}
+[9.308280] (-) TimerEvent: {}
+[9.357270] (custom_msgs) StdoutLine: {'line': b'[ 77%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[9.409293] (-) TimerEvent: {}
+[9.510299] (-) TimerEvent: {}
+[9.611301] (-) TimerEvent: {}
+[9.712281] (-) TimerEvent: {}
+[9.813294] (-) TimerEvent: {}
+[9.914279] (-) TimerEvent: {}
+[9.963069] (custom_msgs) StdoutLine: {'line': b'[ 77%] Built target custom_msgs__py\n'}
+[10.015282] (-) TimerEvent: {}
+[10.117331] (-) TimerEvent: {}
+[10.222062] (-) TimerEvent: {}
+[10.235255] (custom_msgs) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/srv/_my_time_s.c.o\x1b[0m\n'}
+[10.322303] (-) TimerEvent: {}
+[10.423280] (-) TimerEvent: {}
+[10.525299] (-) TimerEvent: {}
+[10.631337] (-) TimerEvent: {}
+[10.732307] (-) TimerEvent: {}
+[10.833306] (-) TimerEvent: {}
+[10.845728] (custom_msgs) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking C shared library libcustom_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[10.934292] (-) TimerEvent: {}
+[11.036330] (-) TimerEvent: {}
+[11.102269] (custom_msgs) StdoutLine: {'line': b'[ 82%] Built target custom_msgs__rosidl_generator_py\n'}
+[11.137266] (-) TimerEvent: {}
+[11.238279] (-) TimerEvent: {}
+[11.339320] (-) TimerEvent: {}
+[11.401786] (custom_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/custom_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[11.407390] (custom_msgs) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/custom_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[11.414032] (custom_msgs) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/custom_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[11.440274] (-) TimerEvent: {}
+[11.541295] (-) TimerEvent: {}
+[11.642289] (-) TimerEvent: {}
+[11.747288] (-) TimerEvent: {}
+[11.849292] (-) TimerEvent: {}
+[11.937177] (custom_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[11.937528] (custom_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[11.950278] (-) TimerEvent: {}
+[11.952044] (custom_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[12.052281] (-) TimerEvent: {}
+[12.166289] (-) TimerEvent: {}
+[12.204947] (custom_msgs) StdoutLine: {'line': b'[100%] Built target custom_msgs_s__rosidl_typesupport_c\n'}
+[12.210782] (custom_msgs) StdoutLine: {'line': b'[100%] Built target custom_msgs_s__rosidl_typesupport_fastrtps_c\n'}
+[12.220353] (custom_msgs) StdoutLine: {'line': b'[100%] Built target custom_msgs_s__rosidl_typesupport_introspection_c\n'}
+[12.267270] (-) TimerEvent: {}
+[12.292943] (custom_msgs) CommandEnded: {'returncode': 0}
+[12.298050] (custom_msgs) JobProgress: {'identifier': 'custom_msgs', 'progress': 'install'}
+[12.368414] (-) TimerEvent: {}
+[12.373185] (custom_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspaces/Robotics/robot_workspace/build/custom_msgs'], 'cwd': '/workspaces/Robotics/robot_workspace/build/custom_msgs', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '0b18ec296121', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/workspaces/Robotics', 'TERM_PROGRAM_VERSION': '1.137.0', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-4c69f0af-4a3b-4428-bc1e-67fbf99830af.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-c4aab862-6d95-4b7a-a996-e49a066a716a.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'UV_USE_IO_URING': '0', 'PATH': '/vscode/vscode-server/bin/linux-x64/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-c4aab862-6d95-4b7a-a996-e49a066a716a.sock"]', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-44feafdbef846ff8.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/0d75e5c7d973eda02579d67f48b364b8/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-4bb5a808e4.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-c4aab862-6d95-4b7a-a996-e49a066a716a.sock', 'AMENT_PREFIX_PATH': '/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/Robotics/robot_workspace/build/custom_msgs', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted'}), 'shell': False}
+[12.452267] (custom_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.454900] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/rosidl_interfaces/custom_msgs\n'}
+[12.455687] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/srv/MyTime.json\n'}
+[12.459352] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs\n'}
+[12.460356] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg\n'}
+[12.460815] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[12.461348] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv\n'}
+[12.462653] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/my_time.h\n'}
+[12.463595] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail\n'}
+[12.464111] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.c\n'}
+[12.465952] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__functions.h\n'}
+[12.468029] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__struct.h\n'}
+[12.468453] (-) TimerEvent: {}
+[12.469606] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__description.c\n'}
+[12.471422] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__functions.c\n'}
+[12.473114] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.h\n'}
+[12.474461] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/library_path.sh\n'}
+[12.475148] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/library_path.dsv\n'}
+[12.477925] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_c.so\n'}
+[12.481256] (custom_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_c.so" to ""\n'}
+[12.481656] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs\n'}
+[12.481858] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg\n'}
+[12.482163] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[12.482724] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv\n'}
+[12.483090] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail\n'}
+[12.483418] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__rosidl_typesupport_fastrtps_c.h\n'}
+[12.485011] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[12.487431] (custom_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[12.487830] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs\n'}
+[12.488098] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg\n'}
+[12.488342] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[12.488724] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv\n'}
+[12.489147] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail\n'}
+[12.489947] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.c\n'}
+[12.491204] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__rosidl_typesupport_introspection_c.h\n'}
+[12.492938] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_c.so\n'}
+[12.495312] (custom_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[12.495981] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_c.so\n'}
+[12.497726] (custom_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_c.so" to ""\n'}
+[12.498180] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs\n'}
+[12.498605] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg\n'}
+[12.498923] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[12.500350] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv\n'}
+[12.500717] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/my_time.hpp\n'}
+[12.501884] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail\n'}
+[12.502496] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.hpp\n'}
+[12.503925] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__struct.hpp\n'}
+[12.505623] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__builder.hpp\n'}
+[12.506984] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__traits.hpp\n'}
+[12.508594] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs\n'}
+[12.508917] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg\n'}
+[12.509494] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[12.509956] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv\n'}
+[12.510214] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail\n'}
+[12.510746] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.511998] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/dds_fastrtps\n'}
+[12.512717] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[12.515494] (custom_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[12.515764] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs\n'}
+[12.516069] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv\n'}
+[12.516340] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail\n'}
+[12.516884] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.cpp\n'}
+[12.518241] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.519959] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[12.522768] (custom_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[12.523210] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_cpp.so\n'}
+[12.525827] (custom_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[12.526211] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/pythonpath.sh\n'}
+[12.526528] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/pythonpath.dsv\n'}
+[12.526800] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info\n'}
+[12.527160] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[12.528068] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[12.529740] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[12.531584] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[12.532979] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs\n'}
+[12.533668] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so\n'}
+[12.535041] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/__init__.py\n'}
+[12.536504] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[12.537824] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[12.539406] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[12.540941] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[12.542551] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[12.543771] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv\n'}
+[12.544185] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/_my_time_s.c\n'}
+[12.545651] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/_my_time.py\n'}
+[12.547355] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/__init__.py\n'}
+[12.569257] (-) TimerEvent: {}
+[12.673313] (-) TimerEvent: {}
+[12.714776] (custom_msgs) StdoutLine: {'line': b"Listing '/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs'...\n"}
+[12.715119] (custom_msgs) StdoutLine: {'line': b"Compiling '/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/__init__.py'...\n"}
+[12.715300] (custom_msgs) StdoutLine: {'line': b"Listing '/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv'...\n"}
+[12.715458] (custom_msgs) StdoutLine: {'line': b"Compiling '/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/__init__.py'...\n"}
+[12.715648] (custom_msgs) StdoutLine: {'line': b"Compiling '/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/_my_time.py'...\n"}
+[12.728618] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[12.731033] (custom_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[12.731826] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[12.733975] (custom_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[12.734648] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so\n'}
+[12.736871] (custom_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so" to ""\n'}
+[12.737785] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_py.so\n'}
+[12.739745] (custom_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_py.so" to ""\n'}
+[12.740607] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/rust_packages/custom_msgs\n'}
+[12.741089] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust\n'}
+[12.741474] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/Cargo.toml\n'}
+[12.742477] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/build.rs\n'}
+[12.744065] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src\n'}
+[12.744493] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src/lib.rs\n'}
+[12.746157] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src/srv.rs\n'}
+[12.747763] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src/srv\n'}
+[12.748310] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src/srv/rmw.rs\n'}
+[12.749876] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/srv/MyTime.idl\n'}
+[12.751541] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/srv/MyTime.srv\n'}
+[12.753067] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/package_run_dependencies/custom_msgs\n'}
+[12.753412] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/parent_prefix_path/custom_msgs\n'}
+[12.753792] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.sh\n'}
+[12.754045] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.dsv\n'}
+[12.754347] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/path.sh\n'}
+[12.754526] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/path.dsv\n'}
+[12.754856] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/local_setup.bash\n'}
+[12.755391] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/local_setup.sh\n'}
+[12.755809] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/local_setup.zsh\n'}
+[12.756084] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/local_setup.dsv\n'}
+[12.756399] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/package.dsv\n'}
+[12.757670] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/packages/custom_msgs\n'}
+[12.759288] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cExport.cmake\n'}
+[12.759750] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[12.760290] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[12.760732] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[12.761100] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[12.761557] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[12.762372] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cExport.cmake\n'}
+[12.762798] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[12.763147] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cppExport.cmake\n'}
+[12.763608] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[12.763904] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[12.764457] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[12.764794] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[12.765143] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[12.765477] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[12.766249] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_pyExport.cmake\n'}
+[12.766934] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[12.767330] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[12.767763] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[12.768003] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[12.768233] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[12.768486] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[12.768750] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[12.769372] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[12.770311] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig.cmake\n'}
+[12.771255] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig-version.cmake\n'}
+[12.774280] (-) TimerEvent: {}
+[12.774420] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/package.xml\n'}
+[12.777698] (custom_msgs) CommandEnded: {'returncode': 0}
+[12.812984] (custom_msgs) JobEnded: {'identifier': 'custom_msgs', 'rc': 0}
+[12.815188] (-) EventReactorShutdown: {}

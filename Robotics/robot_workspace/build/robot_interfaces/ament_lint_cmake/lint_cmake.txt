@@ -1,0 +1,9 @@
+-- run_test.py: invoking following command in '/workspaces/Robotics/robot_workspace/src/robot_interfaces':
+ - /opt/ros/kilted/bin/ament_lint_cmake --xunit-file /workspaces/Robotics/robot_workspace/build/robot_interfaces/test_results/robot_interfaces/lint_cmake.xunit.xml
+
+
+No problems found
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/workspaces/Robotics/robot_workspace/build/robot_interfaces/test_results/robot_interfaces/lint_cmake.xunit.xml'

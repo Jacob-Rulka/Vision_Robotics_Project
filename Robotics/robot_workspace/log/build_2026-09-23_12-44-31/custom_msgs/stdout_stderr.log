@@ -1,0 +1,24 @@
+[  2%] Built target custom_msgs__rosidl_generator_type_description
+[  5%] Built target custom_msgs__rs
+[  5%] Built target ament_cmake_python_copy_custom_msgs
+[  8%] Built target custom_msgs__cpp
+[ 22%] Built target custom_msgs__rosidl_generator_c
+[ 45%] Built target custom_msgs__rosidl_typesupport_introspection_c
+[ 45%] Built target custom_msgs__rosidl_typesupport_introspection_cpp
+[ 48%] Built target custom_msgs__rosidl_typesupport_cpp
+[ 62%] Built target custom_msgs__rosidl_typesupport_fastrtps_cpp
+[ 65%] Built target custom_msgs__rosidl_typesupport_fastrtps_c
+[ 74%] Built target custom_msgs__rosidl_typesupport_c
+running egg_info
+writing custom_msgs.egg-info/PKG-INFO
+writing dependency_links to custom_msgs.egg-info/dependency_links.txt
+writing top-level names to custom_msgs.egg-info/top_level.txt
+reading manifest file 'custom_msgs.egg-info/SOURCES.txt'
+writing manifest file 'custom_msgs.egg-info/SOURCES.txt'
+[ 74%] Built target ament_cmake_python_build_custom_msgs_egg
+[ 74%] Built target custom_msgs
+[ 77%] Built target custom_msgs__py
+[ 82%] Built target custom_msgs__rosidl_generator_py
+[ 91%] Built target custom_msgs_s__rosidl_typesupport_fastrtps_c
+[ 94%] Built target custom_msgs_s__rosidl_typesupport_introspection_c
+[100%] Built target custom_msgs_s__rosidl_typesupport_c

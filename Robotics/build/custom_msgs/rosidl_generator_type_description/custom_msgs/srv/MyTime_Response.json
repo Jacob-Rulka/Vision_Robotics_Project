@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "custom_msgs/srv/MyTime_Response",
+      "fields": [
+        {
+          "name": "average",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "custom_msgs/srv/MyTime_Response",
+      "hash_string": "RIHS01_eda10a4e46866e0ae9e4386e7d8745d8828f2591488d960123bb7d64201019ef"
+    }
+  ]
+}

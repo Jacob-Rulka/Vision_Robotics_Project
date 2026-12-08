@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "robot_interfaces/srv/ComputeRectangleArea_Response",
+      "fields": [
+        {
+          "name": "area",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "robot_interfaces/srv/ComputeRectangleArea_Response",
+      "hash_string": "RIHS01_2c08ff89a0925d43a123aa4009ff3d6c40dfc699c3059be432ae8ef92536ef24"
+    }
+  ]
+}

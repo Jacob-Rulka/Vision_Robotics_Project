@@ -1,0 +1,28 @@
+[1.483s] Invoking command in '/workspaces/Robotics/robot_workspace/src/perception_pkg': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/Robotics/robot_workspace/build/perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/perception_pkg build --build-base /workspaces/Robotics/robot_workspace/build/perception_pkg/build install --record /workspaces/Robotics/robot_workspace/build/perception_pkg/install.log --install-scripts $base/lib/perception_pkg --single-version-externally-managed install_data
+[1.919s] running egg_info
+[1.937s] writing ../../build/perception_pkg/perception_pkg.egg-info/PKG-INFO
+[1.939s] writing dependency_links to ../../build/perception_pkg/perception_pkg.egg-info/dependency_links.txt
+[1.940s] writing entry points to ../../build/perception_pkg/perception_pkg.egg-info/entry_points.txt
+[1.941s] writing requirements to ../../build/perception_pkg/perception_pkg.egg-info/requires.txt
+[1.941s] writing top-level names to ../../build/perception_pkg/perception_pkg.egg-info/top_level.txt
+[1.986s] reading manifest file '../../build/perception_pkg/perception_pkg.egg-info/SOURCES.txt'
+[1.988s] writing manifest file '../../build/perception_pkg/perception_pkg.egg-info/SOURCES.txt'
+[1.989s] running build
+[1.990s] running build_py
+[1.991s] copying perception_pkg/yolo_node.py -> /workspaces/Robotics/robot_workspace/build/perception_pkg/build/lib/perception_pkg
+[1.993s] copying perception_pkg/__init__.py -> /workspaces/Robotics/robot_workspace/build/perception_pkg/build/lib/perception_pkg
+[1.994s] copying perception_pkg/py.typed -> /workspaces/Robotics/robot_workspace/build/perception_pkg/build/lib/perception_pkg
+[1.995s] running install
+[2.001s] running install_lib
+[2.024s] copying /workspaces/Robotics/robot_workspace/build/perception_pkg/build/lib/perception_pkg/yolo_node.py -> /workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages/perception_pkg
+[2.025s] byte-compiling /workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages/perception_pkg/yolo_node.py to yolo_node.cpython-312.pyc
+[2.033s] running install_data
+[2.034s] copying resource/perception_pkg -> /workspaces/Robotics/robot_workspace/install/perception_pkg/share/ament_index/resource_index/packages
+[2.035s] copying package.xml -> /workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg
+[2.036s] running install_egg_info
+[2.056s] removing '/workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages/perception_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[2.057s] Copying ../../build/perception_pkg/perception_pkg.egg-info to /workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages/perception_pkg-0.0.0-py3.12.egg-info
+[2.067s] running install_scripts
+[2.113s] Installing yolo_node script to /workspaces/Robotics/robot_workspace/install/perception_pkg/lib/perception_pkg
+[2.115s] writing list of installed files to '/workspaces/Robotics/robot_workspace/build/perception_pkg/install.log'
+[2.142s] Invoked command in '/workspaces/Robotics/robot_workspace/src/perception_pkg' returned '0': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/Robotics/robot_workspace/build/perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/perception_pkg build --build-base /workspaces/Robotics/robot_workspace/build/perception_pkg/build install --record /workspaces/Robotics/robot_workspace/build/perception_pkg/install.log --install-scripts $base/lib/perception_pkg --single-version-externally-managed install_data

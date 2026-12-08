@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/workspaces/Robotics/robot_workspace/src/robot_interfaces" FILES "/opt/ros/kilted/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/robot_interfaces/environment")

@@ -1,0 +1,50 @@
+[0.952s] Invoking command in '/workspaces/Robotics/robot_workspace/src/perception_pkg': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/perception_pkg:${AMENT_PREFIX_PATH} PYTEST_ADDOPTS=--tb=short --junit-xml=/workspaces/Robotics/robot_workspace/build/perception_pkg/pytest.xml --junit-prefix=perception_pkg -o cache_dir=/workspaces/Robotics/robot_workspace/build/perception_pkg/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest
+[1.605s] ============================= test session starts ==============================
+[1.605s] platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+[1.610s] cachedir: /workspaces/Robotics/robot_workspace/build/perception_pkg/.pytest_cache
+[1.610s] rootdir: /workspaces/Robotics/robot_workspace/src/perception_pkg
+[1.612s] plugins: ament-pep257-0.19.3, ament-copyright-0.19.3, launch-testing-ros-0.28.6, launch-testing-3.8.8, ament-lint-0.19.3, ament-xmllint-0.19.3, ament-flake8-0.19.3, anyio-4.16.0, colcon-core-0.21.1
+[1.768s] collecting ... 
+[1.768s] collected 0 items / 1 error                                                    
+[1.830s] 
+[1.831s] ==================================== ERRORS ====================================
+[1.831s] ________________________ ERROR collecting test session _________________________
+[1.831s] /usr/lib/python3/dist-packages/pluggy/_hooks.py:501: in __call__
+[1.832s]     return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+[1.835s] /usr/lib/python3/dist-packages/pluggy/_manager.py:119: in _hookexec
+[1.835s]     return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+[1.835s] /usr/lib/python3/dist-packages/_pytest/python.py:215: in pytest_collect_file
+[1.835s]     module: Module = ihook.pytest_pycollect_makemodule(
+[1.835s] /usr/lib/python3/dist-packages/_pytest/config/compat.py:66: in fixed_hook
+[1.835s]     return hook(**kw)
+[1.836s] /usr/lib/python3/dist-packages/pluggy/_hooks.py:501: in __call__
+[1.836s]     return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+[1.836s] /usr/lib/python3/dist-packages/pluggy/_manager.py:119: in _hookexec
+[1.836s]     return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+[1.836s] /opt/ros/kilted/lib/python3.12/site-packages/launch_testing/pytest/hooks.py:193: in pytest_pycollect_makemodule
+[1.836s]     entrypoint = find_launch_test_entrypoint(path)
+[1.836s] /opt/ros/kilted/lib/python3.12/site-packages/launch_testing/pytest/hooks.py:183: in find_launch_test_entrypoint
+[1.837s]     module = import_path(path, root=None)
+[1.837s] /usr/lib/python3/dist-packages/_pytest/pathlib.py:567: in import_path
+[1.837s]     importlib.import_module(module_name)
+[1.837s] /usr/lib/python3.12/importlib/__init__.py:90: in import_module
+[1.837s]     return _bootstrap._gcd_import(name[level:], package, level)
+[1.837s] <frozen importlib._bootstrap>:1387: in _gcd_import
+[1.838s]     ???
+[1.838s] <frozen importlib._bootstrap>:1360: in _find_and_load
+[1.838s]     ???
+[1.838s] <frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+[1.840s]     ???
+[1.841s] <frozen importlib._bootstrap>:935: in _load_unlocked
+[1.841s]     ???
+[1.841s] /usr/lib/python3/dist-packages/_pytest/assertion/rewrite.py:186: in exec_module
+[1.842s]     exec(co, module.__dict__)
+[1.842s] test/test_mypy.py:15: in <module>
+[1.842s]     from ament_mypy.main import main
+[1.842s] E   ModuleNotFoundError: No module named 'ament_mypy'
+[1.843s] - generated xml file: /workspaces/Robotics/robot_workspace/build/perception_pkg/pytest.xml -
+[1.843s] =========================== short test summary info ============================
+[1.843s] ERROR  - ModuleNotFoundError: No module named 'ament_mypy'
+[1.844s] !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+[1.844s] =============================== 1 error in 0.23s ===============================
+[1.898s] Invoked command in '/workspaces/Robotics/robot_workspace/src/perception_pkg' returned '2': AMENT_PREFIX_PATH=/workspaces/Robotics/robot_workspace/install/perception_pkg:${AMENT_PREFIX_PATH} PYTEST_ADDOPTS=--tb=short --junit-xml=/workspaces/Robotics/robot_workspace/build/perception_pkg/pytest.xml --junit-prefix=perception_pkg -o cache_dir=/workspaces/Robotics/robot_workspace/build/perception_pkg/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest

@@ -1,0 +1,4 @@
+int64 operand_one
+int64 operand_two
+---
+int64 total

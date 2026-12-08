@@ -1,0 +1,11 @@
+{
+  "package_name": "custom_msgs",
+  "output_dir": "/workspaces/Robotics/build/custom_msgs/rosidl_generator_type_description/custom_msgs",
+  "idl_tuples": [
+    "/workspaces/Robotics/build/custom_msgs/rosidl_adapter/custom_msgs:srv/MyTime.idl"
+  ],
+  "include_paths": [
+    "service_msgs:/opt/ros/kilted/share/service_msgs",
+    "builtin_interfaces:/opt/ros/kilted/share/builtin_interfaces"
+  ]
+}

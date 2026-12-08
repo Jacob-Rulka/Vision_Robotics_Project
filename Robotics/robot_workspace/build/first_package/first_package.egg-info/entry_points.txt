@@ -1,0 +1,4 @@
+[console_scripts]
+add_two_integers = first_package.add_two_integers_server:main
+add_two_integers_client = first_package.add_two_integers_client:main
+server_node = first_package.server:main

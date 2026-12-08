@@ -1,0 +1,656 @@
+[0.000000] (-) TimerEvent: {}
+[0.001244] (custom_msgs) JobQueued: {'identifier': 'custom_msgs', 'dependencies': OrderedDict()}
+[0.002953] (robot_interfaces) JobQueued: {'identifier': 'robot_interfaces', 'dependencies': OrderedDict()}
+[0.003192] (first_package) JobQueued: {'identifier': 'first_package', 'dependencies': OrderedDict({'robot_interfaces': '/workspaces/Robotics/robot_workspace/install/robot_interfaces'})}
+[0.003267] (robot_interfaces) JobStarted: {'identifier': 'robot_interfaces'}
+[0.012350] (custom_msgs) JobStarted: {'identifier': 'custom_msgs'}
+[0.062168] (robot_interfaces) JobProgress: {'identifier': 'robot_interfaces', 'progress': 'cmake'}
+[0.063729] (robot_interfaces) JobProgress: {'identifier': 'robot_interfaces', 'progress': 'build'}
+[0.067223] (robot_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspaces/Robotics/robot_workspace/build/robot_interfaces', '--', '-j12', '-l12'], 'cwd': '/workspaces/Robotics/robot_workspace/build/robot_interfaces', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '0b18ec296121', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/workspaces/Robotics', 'TERM_PROGRAM_VERSION': '1.139.0', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-ec18fbf2-90fb-430c-970f-f32afa25e5a6.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'UV_USE_IO_URING': '0', 'PATH': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock"]', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-c518d268c8603c90.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/0d75e5c7d973eda02579d67f48b364b8/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-4bb5a808e4.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock', 'AMENT_PREFIX_PATH': '/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/Robotics/robot_workspace/build/robot_interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted'}), 'shell': False}
+[0.074433] (custom_msgs) JobProgress: {'identifier': 'custom_msgs', 'progress': 'cmake'}
+[0.074835] (custom_msgs) JobProgress: {'identifier': 'custom_msgs', 'progress': 'build'}
+[0.075161] (custom_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspaces/Robotics/robot_workspace/build/custom_msgs', '--', '-j12', '-l12'], 'cwd': '/workspaces/Robotics/robot_workspace/build/custom_msgs', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '0b18ec296121', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/workspaces/Robotics', 'TERM_PROGRAM_VERSION': '1.139.0', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-ec18fbf2-90fb-430c-970f-f32afa25e5a6.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'UV_USE_IO_URING': '0', 'PATH': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock"]', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-c518d268c8603c90.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/0d75e5c7d973eda02579d67f48b364b8/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-4bb5a808e4.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock', 'AMENT_PREFIX_PATH': '/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/Robotics/robot_workspace/build/custom_msgs', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted'}), 'shell': False}
+[0.097493] (-) TimerEvent: {}
+[0.198600] (-) TimerEvent: {}
+[0.300525] (-) TimerEvent: {}
+[0.340218] (robot_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 2.7.5 (/opt/ros/kilted/share/ament_cmake/cmake)\n'}
+[0.401492] (-) TimerEvent: {}
+[0.505501] (-) TimerEvent: {}
+[0.606503] (-) TimerEvent: {}
+[0.666177] (custom_msgs) StdoutLine: {'line': b'[  2%] Built target custom_msgs__rosidl_generator_type_description\n'}
+[0.672921] (custom_msgs) StdoutLine: {'line': b'[  5%] Built target custom_msgs__rs\n'}
+[0.707528] (-) TimerEvent: {}
+[0.730075] (robot_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.7.2 (/opt/ros/kilted/share/rosidl_default_generators/cmake)\n'}
+[0.739034] (robot_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.777760] (custom_msgs) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_custom_msgs\n'}
+[0.783684] (robot_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.808504] (-) TimerEvent: {}
+[0.822892] (robot_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.9.6 (/opt/ros/kilted/share/rosidl_adapter/cmake)\n'}
+[0.909489] (-) TimerEvent: {}
+[0.941457] (custom_msgs) StdoutLine: {'line': b'[  8%] Built target custom_msgs__cpp\n'}
+[0.951309] (custom_msgs) StdoutLine: {'line': b'[ 22%] Built target custom_msgs__rosidl_generator_c\n'}
+[1.010502] (-) TimerEvent: {}
+[1.113287] (-) TimerEvent: {}
+[1.225504] (-) TimerEvent: {}
+[1.248429] (custom_msgs) StdoutLine: {'line': b'[ 48%] Built target custom_msgs__rosidl_typesupport_introspection_c\n'}
+[1.250192] (custom_msgs) StdoutLine: {'line': b'[ 48%] Built target custom_msgs__rosidl_typesupport_introspection_cpp\n'}
+[1.254444] (custom_msgs) StdoutLine: {'line': b'[ 57%] Built target custom_msgs__rosidl_typesupport_fastrtps_c\n'}
+[1.256039] (custom_msgs) StdoutLine: {'line': b'[ 57%] Built target custom_msgs__rosidl_typesupport_cpp\n'}
+[1.274496] (custom_msgs) StdoutLine: {'line': b'[ 65%] Built target custom_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[1.289469] (custom_msgs) StdoutLine: {'line': b'[ 74%] Built target custom_msgs__rosidl_typesupport_c\n'}
+[1.326514] (-) TimerEvent: {}
+[1.344453] (custom_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[1.359313] (custom_msgs) StdoutLine: {'line': b'writing custom_msgs.egg-info/PKG-INFO\n'}
+[1.360946] (custom_msgs) StdoutLine: {'line': b'writing dependency_links to custom_msgs.egg-info/dependency_links.txt\n'}
+[1.361828] (custom_msgs) StdoutLine: {'line': b'writing top-level names to custom_msgs.egg-info/top_level.txt\n'}
+[1.407123] (custom_msgs) StdoutLine: {'line': b"reading manifest file 'custom_msgs.egg-info/SOURCES.txt'\n"}
+[1.408678] (custom_msgs) StdoutLine: {'line': b"writing manifest file 'custom_msgs.egg-info/SOURCES.txt'\n"}
+[1.427483] (-) TimerEvent: {}
+[1.515418] (custom_msgs) StdoutLine: {'line': b'[ 74%] Built target ament_cmake_python_build_custom_msgs_egg\n'}
+[1.528440] (-) TimerEvent: {}
+[1.550564] (custom_msgs) StdoutLine: {'line': b'[ 74%] Built target custom_msgs\n'}
+[1.629496] (-) TimerEvent: {}
+[1.730498] (-) TimerEvent: {}
+[1.774038] (robot_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros_core: 0.14.7 (/opt/ros/kilted/share/ament_cmake_ros_core/cmake)\n'}
+[1.800065] (custom_msgs) StdoutLine: {'line': b'[ 77%] Built target custom_msgs__py\n'}
+[1.831539] (-) TimerEvent: {}
+[1.934513] (-) TimerEvent: {}
+[2.035519] (-) TimerEvent: {}
+[2.086547] (custom_msgs) StdoutLine: {'line': b'[ 82%] Built target custom_msgs__rosidl_generator_py\n'}
+[2.136492] (-) TimerEvent: {}
+[2.228059] (robot_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.237539] (-) TimerEvent: {}
+[2.340495] (-) TimerEvent: {}
+[2.364512] (custom_msgs) StdoutLine: {'line': b'[ 88%] Built target custom_msgs_s__rosidl_typesupport_c\n'}
+[2.368378] (custom_msgs) StdoutLine: {'line': b'[100%] Built target custom_msgs_s__rosidl_typesupport_introspection_c\n'}
+[2.373651] (custom_msgs) StdoutLine: {'line': b'[100%] Built target custom_msgs_s__rosidl_typesupport_fastrtps_c\n'}
+[2.442488] (-) TimerEvent: {}
+[2.451784] (custom_msgs) CommandEnded: {'returncode': 0}
+[2.455670] (custom_msgs) JobProgress: {'identifier': 'custom_msgs', 'progress': 'install'}
+[2.529827] (custom_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspaces/Robotics/robot_workspace/build/custom_msgs'], 'cwd': '/workspaces/Robotics/robot_workspace/build/custom_msgs', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '0b18ec296121', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/workspaces/Robotics', 'TERM_PROGRAM_VERSION': '1.139.0', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-ec18fbf2-90fb-430c-970f-f32afa25e5a6.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'UV_USE_IO_URING': '0', 'PATH': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock"]', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-c518d268c8603c90.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/0d75e5c7d973eda02579d67f48b364b8/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-4bb5a808e4.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock', 'AMENT_PREFIX_PATH': '/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/Robotics/robot_workspace/build/custom_msgs', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted'}), 'shell': False}
+[2.543729] (-) TimerEvent: {}
+[2.609457] (custom_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.612470] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/rosidl_interfaces/custom_msgs\n'}
+[2.614134] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/srv/MyTime.json\n'}
+[2.617895] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs\n'}
+[2.619036] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg\n'}
+[2.619506] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[2.619851] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv\n'}
+[2.620185] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/my_time.h\n'}
+[2.620568] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail\n'}
+[2.621104] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.c\n'}
+[2.627045] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__functions.h\n'}
+[2.627561] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__struct.h\n'}
+[2.627849] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__description.c\n'}
+[2.628210] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__functions.c\n'}
+[2.628417] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.h\n'}
+[2.629690] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/library_path.sh\n'}
+[2.632622] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/library_path.dsv\n'}
+[2.636875] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_c.so\n'}
+[2.638464] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs\n'}
+[2.638929] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg\n'}
+[2.639547] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[2.639877] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv\n'}
+[2.640251] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail\n'}
+[2.640555] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__rosidl_typesupport_fastrtps_c.h\n'}
+[2.641236] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[2.641769] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs\n'}
+[2.642139] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg\n'}
+[2.642604] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[2.643115] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv\n'}
+[2.643910] (-) TimerEvent: {}
+[2.644211] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail\n'}
+[2.644707] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.c\n'}
+[2.646125] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__rosidl_typesupport_introspection_c.h\n'}
+[2.647155] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_c.so\n'}
+[2.648376] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_c.so\n'}
+[2.649049] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs\n'}
+[2.649637] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg\n'}
+[2.650263] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[2.650492] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv\n'}
+[2.650897] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/my_time.hpp\n'}
+[2.651199] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail\n'}
+[2.651858] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.hpp\n'}
+[2.652192] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__struct.hpp\n'}
+[2.652659] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__builder.hpp\n'}
+[2.653197] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__traits.hpp\n'}
+[2.653687] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs\n'}
+[2.654096] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg\n'}
+[2.654505] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[2.654735] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv\n'}
+[2.655051] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail\n'}
+[2.655287] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.655553] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/dds_fastrtps\n'}
+[2.656462] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[2.657640] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs\n'}
+[2.658064] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv\n'}
+[2.658407] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail\n'}
+[2.659048] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__type_support.cpp\n'}
+[2.659614] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/include/custom_msgs/custom_msgs/srv/detail/my_time__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.660273] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[2.661739] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_cpp.so\n'}
+[2.662459] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/pythonpath.sh\n'}
+[2.662830] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/pythonpath.dsv\n'}
+[2.663345] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info\n'}
+[2.663655] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[2.664836] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[2.666842] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[2.668858] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[2.670222] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs\n'}
+[2.671129] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so\n'}
+[2.671809] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/__init__.py\n'}
+[2.672584] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[2.673080] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[2.673538] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[2.673934] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[2.674208] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[2.674519] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv\n'}
+[2.676011] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/_my_time_s.c\n'}
+[2.676814] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/_my_time.py\n'}
+[2.679295] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv/__init__.py\n'}
+[2.744536] (-) TimerEvent: {}
+[2.809733] (robot_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.825109] (custom_msgs) StdoutLine: {'line': b"Listing '/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs'...\n"}
+[2.827618] (custom_msgs) StdoutLine: {'line': b"Listing '/workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/srv'...\n"}
+[2.839295] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[2.840556] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[2.841478] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/python3.12/site-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.so\n'}
+[2.842543] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_py.so\n'}
+[2.843713] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/rust_packages/custom_msgs\n'}
+[2.844066] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust\n'}
+[2.844701] (-) TimerEvent: {}
+[2.844923] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/Cargo.toml\n'}
+[2.845408] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/build.rs\n'}
+[2.846104] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src\n'}
+[2.846604] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src/lib.rs\n'}
+[2.846907] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src/srv.rs\n'}
+[2.847223] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src/srv\n'}
+[2.847542] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/rust/src/srv/rmw.rs\n'}
+[2.847912] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/srv/MyTime.idl\n'}
+[2.848265] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/srv/MyTime.srv\n'}
+[2.848813] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/package_run_dependencies/custom_msgs\n'}
+[2.849219] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/parent_prefix_path/custom_msgs\n'}
+[2.849733] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.sh\n'}
+[2.850177] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.dsv\n'}
+[2.850575] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/path.sh\n'}
+[2.851253] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/environment/path.dsv\n'}
+[2.851730] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/local_setup.bash\n'}
+[2.852148] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/local_setup.sh\n'}
+[2.852916] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/local_setup.zsh\n'}
+[2.853199] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/local_setup.dsv\n'}
+[2.853427] (custom_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/package.dsv\n'}
+[2.853798] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/ament_index/resource_index/packages/custom_msgs\n'}
+[2.855633] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cExport.cmake\n'}
+[2.856123] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[2.856798] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[2.857241] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[2.858669] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[2.864133] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[2.866916] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cExport.cmake\n'}
+[2.868580] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[2.870533] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cppExport.cmake\n'}
+[2.873288] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[2.874817] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[2.875986] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[2.876587] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[2.877762] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[2.878624] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[2.879588] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_pyExport.cmake\n'}
+[2.881279] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[2.884912] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[2.886629] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[2.887313] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[2.888077] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[2.888476] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[2.888760] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[2.889159] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[2.890533] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig.cmake\n'}
+[2.891681] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig-version.cmake\n'}
+[2.894746] (custom_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/custom_msgs/share/custom_msgs/package.xml\n'}
+[2.899737] (custom_msgs) CommandEnded: {'returncode': 0}
+[2.945460] (-) TimerEvent: {}
+[2.957179] (custom_msgs) JobEnded: {'identifier': 'custom_msgs', 'rc': 0}
+[3.046502] (-) TimerEvent: {}
+[3.148535] (-) TimerEvent: {}
+[3.249553] (-) TimerEvent: {}
+[3.352517] (-) TimerEvent: {}
+[3.453497] (-) TimerEvent: {}
+[3.555579] (-) TimerEvent: {}
+[3.617871] (robot_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[3.656518] (-) TimerEvent: {}
+[3.757595] (-) TimerEvent: {}
+[3.797618] (robot_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[3.832472] (robot_interfaces) StdoutLine: {'line': b'-- Configuring done (3.5s)\n'}
+[3.858659] (-) TimerEvent: {}
+[3.960491] (-) TimerEvent: {}
+[4.061542] (-) TimerEvent: {}
+[4.103393] (robot_interfaces) StdoutLine: {'line': b'-- Generating done (0.2s)\n'}
+[4.162545] (-) TimerEvent: {}
+[4.173587] (robot_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /workspaces/Robotics/robot_workspace/build/robot_interfaces\n'}
+[4.263509] (-) TimerEvent: {}
+[4.365515] (-) TimerEvent: {}
+[4.466504] (-) TimerEvent: {}
+[4.567559] (-) TimerEvent: {}
+[4.572084] (robot_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[4.588345] (robot_interfaces) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[4.668034] (-) TimerEvent: {}
+[4.728209] (robot_interfaces) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_copy_robot_interfaces\n'}
+[4.768508] (-) TimerEvent: {}
+[4.870497] (-) TimerEvent: {}
+[4.971497] (-) TimerEvent: {}
+[5.072508] (-) TimerEvent: {}
+[5.099497] (robot_interfaces) StdoutLine: {'line': b'[  4%] Built target robot_interfaces__rosidl_generator_type_description\n'}
+[5.173517] (-) TimerEvent: {}
+[5.248066] (robot_interfaces) StdoutLine: {'line': b'[  4%] Built target robot_interfaces__rs\n'}
+[5.274516] (-) TimerEvent: {}
+[5.296733] (robot_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[5.303048] (robot_interfaces) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[5.313166] (robot_interfaces) StdoutLine: {'line': b'writing robot_interfaces.egg-info/PKG-INFO\n'}
+[5.315051] (robot_interfaces) StdoutLine: {'line': b'writing dependency_links to robot_interfaces.egg-info/dependency_links.txt\n'}
+[5.318479] (robot_interfaces) StdoutLine: {'line': b'writing top-level names to robot_interfaces.egg-info/top_level.txt\n'}
+[5.363267] (robot_interfaces) StdoutLine: {'line': b"reading manifest file 'robot_interfaces.egg-info/SOURCES.txt'\n"}
+[5.367977] (robot_interfaces) StdoutLine: {'line': b"writing manifest file 'robot_interfaces.egg-info/SOURCES.txt'\n"}
+[5.375743] (-) TimerEvent: {}
+[5.456887] (robot_interfaces) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[5.476532] (-) TimerEvent: {}
+[5.508549] (robot_interfaces) StdoutLine: {'line': b'[  8%] Built target ament_cmake_python_build_robot_interfaces_egg\n'}
+[5.577492] (-) TimerEvent: {}
+[5.679498] (-) TimerEvent: {}
+[5.780521] (-) TimerEvent: {}
+[5.884412] (-) TimerEvent: {}
+[5.991489] (-) TimerEvent: {}
+[6.093142] (-) TimerEvent: {}
+[6.197584] (-) TimerEvent: {}
+[6.225466] (robot_interfaces) StdoutLine: {'line': b'[  8%] Built target robot_interfaces__cpp\n'}
+[6.298596] (-) TimerEvent: {}
+[6.335861] (robot_interfaces) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_interfaces/msg/detail/hardware_status__description.c.o\x1b[0m\n'}
+[6.338990] (robot_interfaces) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_interfaces/srv/detail/add_two_integers__description.c.o\x1b[0m\n'}
+[6.342666] (robot_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_interfaces/srv/detail/add_two_integers__type_support.c.o\x1b[0m\n'}
+[6.345752] (robot_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_interfaces/msg/detail/hardware_status__type_support.c.o\x1b[0m\n'}
+[6.347660] (robot_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_interfaces/msg/detail/hardware_status__functions.c.o\x1b[0m\n'}
+[6.349300] (robot_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_interfaces/srv/detail/add_two_integers__functions.c.o\x1b[0m\n'}
+[6.400078] (-) TimerEvent: {}
+[6.501512] (-) TimerEvent: {}
+[6.602732] (-) TimerEvent: {}
+[6.703501] (-) TimerEvent: {}
+[6.806564] (-) TimerEvent: {}
+[6.866507] (robot_interfaces) StdoutLine: {'line': b'[ 24%] \x1b[32m\x1b[1mLinking C shared library librobot_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[6.907550] (-) TimerEvent: {}
+[7.008519] (-) TimerEvent: {}
+[7.109526] (-) TimerEvent: {}
+[7.143527] (robot_interfaces) StdoutLine: {'line': b'[ 24%] Built target robot_interfaces__rosidl_generator_c\n'}
+[7.211492] (-) TimerEvent: {}
+[7.282365] (robot_interfaces) StdoutLine: {'line': b'[ 26%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[7.287810] (robot_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[7.291471] (robot_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[7.291875] (robot_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[7.292194] (robot_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[7.313472] (robot_interfaces) StdoutLine: {'line': b'[ 37%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[7.314101] (-) TimerEvent: {}
+[7.415502] (-) TimerEvent: {}
+[7.516488] (-) TimerEvent: {}
+[7.617485] (-) TimerEvent: {}
+[7.718490] (-) TimerEvent: {}
+[7.819501] (-) TimerEvent: {}
+[7.920702] (-) TimerEvent: {}
+[8.021505] (-) TimerEvent: {}
+[8.029115] (robot_interfaces) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_interfaces/msg/hardware_status__type_support.cpp.o\x1b[0m\n'}
+[8.031271] (robot_interfaces) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_interfaces/srv/add_two_integers__type_support.cpp.o\x1b[0m\n'}
+[8.064934] (robot_interfaces) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_interfaces/msg/hardware_status__type_support.cpp.o\x1b[0m\n'}
+[8.066025] (robot_interfaces) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_interfaces/srv/add_two_integers__type_support.cpp.o\x1b[0m\n'}
+[8.077979] (robot_interfaces) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_interfaces/srv/detail/add_two_integers__type_support.c.o\x1b[0m\n'}
+[8.103013] (robot_interfaces) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_interfaces/srv/detail/add_two_integers__type_support.cpp.o\x1b[0m\n'}
+[8.110126] (robot_interfaces) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_interfaces/msg/detail/hardware_status__type_support.cpp.o\x1b[0m\n'}
+[8.120588] (robot_interfaces) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_interfaces/msg/detail/hardware_status__type_support.c.o\x1b[0m\n'}
+[8.123718] (-) TimerEvent: {}
+[8.190601] (robot_interfaces) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_interfaces/msg/detail/dds_fastrtps/hardware_status__type_support.cpp.o\x1b[0m\n'}
+[8.211067] (robot_interfaces) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_interfaces/srv/detail/dds_fastrtps/add_two_integers__type_support.cpp.o\x1b[0m\n'}
+[8.224501] (-) TimerEvent: {}
+[8.268026] (robot_interfaces) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_interfaces/msg/detail/hardware_status__type_support_c.cpp.o\x1b[0m\n'}
+[8.275220] (robot_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_interfaces/srv/detail/add_two_integers__type_support_c.cpp.o\x1b[0m\n'}
+[8.325575] (-) TimerEvent: {}
+[8.426855] (-) TimerEvent: {}
+[8.528604] (-) TimerEvent: {}
+[8.616439] (robot_interfaces) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX shared library librobot_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[8.629544] (-) TimerEvent: {}
+[8.638528] (robot_interfaces) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking C shared library librobot_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[8.730386] (-) TimerEvent: {}
+[8.832549] (-) TimerEvent: {}
+[8.936565] (-) TimerEvent: {}
+[8.998511] (robot_interfaces) StdoutLine: {'line': b'[ 68%] Built target robot_interfaces__rosidl_typesupport_c\n'}
+[9.037108] (robot_interfaces) StdoutLine: {'line': b'[ 68%] Built target robot_interfaces__rosidl_typesupport_introspection_c\n'}
+[9.039008] (-) TimerEvent: {}
+[9.140586] (-) TimerEvent: {}
+[9.241512] (-) TimerEvent: {}
+[9.326075] (robot_interfaces) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library librobot_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[9.342500] (-) TimerEvent: {}
+[9.407720] (robot_interfaces) StdoutLine: {'line': b'[ 73%] \x1b[32m\x1b[1mLinking CXX shared library librobot_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[9.443499] (-) TimerEvent: {}
+[9.546250] (-) TimerEvent: {}
+[9.644992] (robot_interfaces) StdoutLine: {'line': b'[ 73%] Built target robot_interfaces__rosidl_typesupport_cpp\n'}
+[9.647705] (-) TimerEvent: {}
+[9.654473] (robot_interfaces) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library librobot_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[9.714484] (robot_interfaces) StdoutLine: {'line': b'[ 75%] Built target robot_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[9.748490] (-) TimerEvent: {}
+[9.760497] (robot_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library librobot_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[9.849495] (-) TimerEvent: {}
+[9.951447] (robot_interfaces) StdoutLine: {'line': b'[ 77%] Built target robot_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[9.951777] (-) TimerEvent: {}
+[10.050799] (robot_interfaces) StdoutLine: {'line': b'[ 77%] Built target robot_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[10.053452] (-) TimerEvent: {}
+[10.154532] (-) TimerEvent: {}
+[10.255541] (-) TimerEvent: {}
+[10.299447] (robot_interfaces) StdoutLine: {'line': b'[ 77%] Built target robot_interfaces\n'}
+[10.356508] (-) TimerEvent: {}
+[10.458533] (-) TimerEvent: {}
+[10.557435] (robot_interfaces) StdoutLine: {'line': b'[ 80%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[10.559546] (-) TimerEvent: {}
+[10.660507] (-) TimerEvent: {}
+[10.764506] (-) TimerEvent: {}
+[10.865498] (-) TimerEvent: {}
+[10.966497] (-) TimerEvent: {}
+[11.067505] (-) TimerEvent: {}
+[11.168518] (-) TimerEvent: {}
+[11.251804] (robot_interfaces) StdoutLine: {'line': b'[ 80%] Built target robot_interfaces__py\n'}
+[11.269471] (-) TimerEvent: {}
+[11.370526] (-) TimerEvent: {}
+[11.472561] (-) TimerEvent: {}
+[11.546471] (robot_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robot_interfaces/msg/_hardware_status_s.c.o\x1b[0m\n'}
+[11.547296] (robot_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robot_interfaces/srv/_add_two_integers_s.c.o\x1b[0m\n'}
+[11.573527] (-) TimerEvent: {}
+[11.674511] (-) TimerEvent: {}
+[11.775512] (-) TimerEvent: {}
+[11.880494] (-) TimerEvent: {}
+[11.982534] (-) TimerEvent: {}
+[12.084788] (-) TimerEvent: {}
+[12.172509] (robot_interfaces) StdoutLine: {'line': b'[ 86%] \x1b[32m\x1b[1mLinking C shared library librobot_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[12.185553] (-) TimerEvent: {}
+[12.287775] (-) TimerEvent: {}
+[12.389681] (-) TimerEvent: {}
+[12.490687] (-) TimerEvent: {}
+[12.549507] (robot_interfaces) StdoutLine: {'line': b'[ 86%] Built target robot_interfaces__rosidl_generator_py\n'}
+[12.591511] (-) TimerEvent: {}
+[12.692505] (-) TimerEvent: {}
+[12.793533] (-) TimerEvent: {}
+[12.881159] (robot_interfaces) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[12.889904] (robot_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[12.891822] (robot_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/robot_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[12.894458] (-) TimerEvent: {}
+[12.995556] (-) TimerEvent: {}
+[13.101847] (-) TimerEvent: {}
+[13.203529] (-) TimerEvent: {}
+[13.305496] (-) TimerEvent: {}
+[13.407498] (-) TimerEvent: {}
+[13.493456] (robot_interfaces) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/robot_interfaces/robot_interfaces_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[13.505127] (robot_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/robot_interfaces/robot_interfaces_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[13.508427] (-) TimerEvent: {}
+[13.512143] (robot_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/robot_interfaces/robot_interfaces_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[13.609773] (-) TimerEvent: {}
+[13.712518] (-) TimerEvent: {}
+[13.771720] (robot_interfaces) StdoutLine: {'line': b'[100%] Built target robot_interfaces_s__rosidl_typesupport_c\n'}
+[13.790509] (robot_interfaces) StdoutLine: {'line': b'[100%] Built target robot_interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[13.796475] (robot_interfaces) StdoutLine: {'line': b'[100%] Built target robot_interfaces_s__rosidl_typesupport_introspection_c\n'}
+[13.813497] (-) TimerEvent: {}
+[13.875571] (robot_interfaces) CommandEnded: {'returncode': 0}
+[13.877796] (robot_interfaces) JobProgress: {'identifier': 'robot_interfaces', 'progress': 'install'}
+[13.878120] (robot_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspaces/Robotics/robot_workspace/build/robot_interfaces'], 'cwd': '/workspaces/Robotics/robot_workspace/build/robot_interfaces', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '0b18ec296121', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/workspaces/Robotics', 'TERM_PROGRAM_VERSION': '1.139.0', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-ec18fbf2-90fb-430c-970f-f32afa25e5a6.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'UV_USE_IO_URING': '0', 'PATH': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock"]', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-c518d268c8603c90.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/0d75e5c7d973eda02579d67f48b364b8/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-4bb5a808e4.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock', 'AMENT_PREFIX_PATH': '/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/Robotics/robot_workspace/build/robot_interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted'}), 'shell': False}
+[13.914518] (-) TimerEvent: {}
+[13.958257] (robot_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[13.961322] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/rosidl_interfaces/robot_interfaces\n'}
+[13.967295] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/msg/HardwareStatus.json\n'}
+[13.970523] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/srv/AddTwoIntegers.json\n'}
+[13.972687] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces\n'}
+[13.973811] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg\n'}
+[13.974240] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[13.974662] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/hardware_status.h\n'}
+[13.975829] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail\n'}
+[13.976244] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__struct.h\n'}
+[13.977920] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__type_support.h\n'}
+[13.979206] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__functions.c\n'}
+[13.981255] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__functions.h\n'}
+[13.983344] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__type_support.c\n'}
+[13.984885] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__description.c\n'}
+[13.986273] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv\n'}
+[13.986752] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/compute_rectangle_area.h\n'}
+[13.987357] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail\n'}
+[13.987821] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__type_support.h\n'}
+[13.988992] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__functions.c\n'}
+[13.990852] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__type_support.c\n'}
+[13.991137] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__functions.h\n'}
+[13.991332] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__description.c\n'}
+[13.991606] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__description.c\n'}
+[13.993135] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__type_support.c\n'}
+[13.994621] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__struct.h\n'}
+[13.996356] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__functions.h\n'}
+[13.999102] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__functions.c\n'}
+[13.999772] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__type_support.h\n'}
+[14.000431] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__struct.h\n'}
+[14.000887] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/add_two_integers.h\n'}
+[14.001591] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/library_path.sh\n'}
+[14.001907] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/library_path.dsv\n'}
+[14.005221] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_generator_c.so\n'}
+[14.009959] (robot_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_generator_c.so" to ""\n'}
+[14.010342] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces\n'}
+[14.010561] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg\n'}
+[14.010901] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail\n'}
+[14.011325] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__rosidl_typesupport_fastrtps_c.h\n'}
+[14.012968] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[14.013339] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv\n'}
+[14.013555] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail\n'}
+[14.013956] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__rosidl_typesupport_fastrtps_c.h\n'}
+[14.014905] (-) TimerEvent: {}
+[14.015915] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__rosidl_typesupport_fastrtps_c.h\n'}
+[14.016857] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[14.019005] (robot_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[14.019481] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces\n'}
+[14.019817] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg\n'}
+[14.020210] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail\n'}
+[14.020973] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__rosidl_typesupport_introspection_c.h\n'}
+[14.022178] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__type_support.c\n'}
+[14.023977] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[14.024286] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv\n'}
+[14.024947] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail\n'}
+[14.025376] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__rosidl_typesupport_introspection_c.h\n'}
+[14.026501] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__type_support.c\n'}
+[14.026854] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__type_support.c\n'}
+[14.028518] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__rosidl_typesupport_introspection_c.h\n'}
+[14.029186] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[14.031591] (robot_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[14.032258] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_c.so\n'}
+[14.034203] (robot_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[14.034833] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces\n'}
+[14.035103] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg\n'}
+[14.035430] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/hardware_status.hpp\n'}
+[14.036497] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail\n'}
+[14.036935] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__builder.hpp\n'}
+[14.038720] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__traits.hpp\n'}
+[14.039964] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__type_support.hpp\n'}
+[14.041594] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__struct.hpp\n'}
+[14.043090] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[14.044268] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv\n'}
+[14.044679] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail\n'}
+[14.045364] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__type_support.hpp\n'}
+[14.046748] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__struct.hpp\n'}
+[14.047073] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__builder.hpp\n'}
+[14.048870] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__struct.hpp\n'}
+[14.050150] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__builder.hpp\n'}
+[14.050595] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__traits.hpp\n'}
+[14.051126] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__type_support.hpp\n'}
+[14.051592] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__traits.hpp\n'}
+[14.052516] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/add_two_integers.hpp\n'}
+[14.054143] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/compute_rectangle_area.hpp\n'}
+[14.054669] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces\n'}
+[14.055008] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg\n'}
+[14.055286] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[14.055516] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail\n'}
+[14.055963] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[14.057621] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/dds_fastrtps\n'}
+[14.058068] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv\n'}
+[14.058395] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail\n'}
+[14.058959] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[14.060763] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[14.061052] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/dds_fastrtps\n'}
+[14.062067] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[14.064695] (robot_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[14.065027] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces\n'}
+[14.065241] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg\n'}
+[14.065546] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail\n'}
+[14.065952] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__type_support.cpp\n'}
+[14.067668] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/hardware_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[14.068935] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv\n'}
+[14.069519] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail\n'}
+[14.070056] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__rosidl_typesupport_introspection_cpp.hpp\n'}
+[14.071321] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__type_support.cpp\n'}
+[14.071725] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/compute_rectangle_area__rosidl_typesupport_introspection_cpp.hpp\n'}
+[14.072335] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/include/robot_interfaces/robot_interfaces/srv/detail/add_two_integers__type_support.cpp\n'}
+[14.074103] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[14.076316] (robot_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[14.077453] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_cpp.so\n'}
+[14.079814] (robot_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[14.080311] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/pythonpath.sh\n'}
+[14.080838] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/pythonpath.dsv\n'}
+[14.081097] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.0.0-py3.12.egg-info\n'}
+[14.081641] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[14.082546] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[14.084130] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[14.085341] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[14.087076] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces\n'}
+[14.087833] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[14.088946] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg\n'}
+[14.089297] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/_hardware_status.py\n'}
+[14.091052] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/_hardware_status_s.c\n'}
+[14.092483] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/__init__.py\n'}
+[14.094140] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/__init__.py\n'}
+[14.095497] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[14.097285] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_c.so\n'}
+[14.099076] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[14.100511] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[14.102273] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/srv\n'}
+[14.102617] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/srv/__init__.py\n'}
+[14.103866] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/srv/_compute_rectangle_area.py\n'}
+[14.104421] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/srv/_add_two_integers_s.c\n'}
+[14.105723] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/srv/_add_two_integers.py\n'}
+[14.107159] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/srv/_compute_rectangle_area_s.c\n'}
+[14.107840] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[14.116664] (-) TimerEvent: {}
+[14.218501] (-) TimerEvent: {}
+[14.274515] (robot_interfaces) StdoutLine: {'line': b"Listing '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces'...\n"}
+[14.276530] (robot_interfaces) StdoutLine: {'line': b"Compiling '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/__init__.py'...\n"}
+[14.276705] (robot_interfaces) StdoutLine: {'line': b"Listing '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg'...\n"}
+[14.276855] (robot_interfaces) StdoutLine: {'line': b"Compiling '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/__init__.py'...\n"}
+[14.276993] (robot_interfaces) StdoutLine: {'line': b"Compiling '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/_hardware_status.py'...\n"}
+[14.277130] (robot_interfaces) StdoutLine: {'line': b"Listing '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/srv'...\n"}
+[14.277301] (robot_interfaces) StdoutLine: {'line': b"Compiling '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/srv/__init__.py'...\n"}
+[14.277447] (robot_interfaces) StdoutLine: {'line': b"Compiling '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/srv/_add_two_integers.py'...\n"}
+[14.290445] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[14.292665] (robot_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[14.293322] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[14.295606] (robot_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[14.296388] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_c.so\n'}
+[14.298334] (robot_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_c.so" to ""\n'}
+[14.299165] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_generator_py.so\n'}
+[14.300971] (robot_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/librobot_interfaces__rosidl_generator_py.so" to ""\n'}
+[14.301770] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/rust_packages/robot_interfaces\n'}
+[14.302292] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust\n'}
+[14.302590] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/Cargo.toml\n'}
+[14.303821] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/build.rs\n'}
+[14.305357] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src\n'}
+[14.305820] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src/msg\n'}
+[14.306190] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src/msg/rmw.rs\n'}
+[14.307487] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src/lib.rs\n'}
+[14.308983] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src/srv.rs\n'}
+[14.310388] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src/msg.rs\n'}
+[14.311646] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src/srv\n'}
+[14.312061] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/rust/src/srv/rmw.rs\n'}
+[14.314248] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/msg/HardwareStatus.idl\n'}
+[14.314630] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/srv/AddTwoIntegers.idl\n'}
+[14.315847] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/msg/HardwareStatus.msg\n'}
+[14.316240] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/srv/AddTwoIntegers.srv\n'}
+[14.317649] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/package_run_dependencies/robot_interfaces\n'}
+[14.318123] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/parent_prefix_path/robot_interfaces\n'}
+[14.318474] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/ament_prefix_path.sh\n'}
+[14.318679] (-) TimerEvent: {}
+[14.318833] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/ament_prefix_path.dsv\n'}
+[14.319389] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/path.sh\n'}
+[14.320046] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/environment/path.dsv\n'}
+[14.320357] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/local_setup.bash\n'}
+[14.320691] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/local_setup.sh\n'}
+[14.320913] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/local_setup.zsh\n'}
+[14.321302] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/local_setup.dsv\n'}
+[14.321906] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.dsv\n'}
+[14.322947] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/ament_index/resource_index/packages/robot_interfaces\n'}
+[14.323897] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_cExport.cmake\n'}
+[14.324374] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[14.324877] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[14.325491] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[14.326020] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[14.326530] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[14.326951] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[14.327299] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[14.327786] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_cppExport.cmake\n'}
+[14.328291] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[14.328594] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[14.329325] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[14.329986] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[14.330529] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[14.330821] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[14.331300] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_pyExport.cmake\n'}
+[14.331616] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[14.332000] (robot_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[14.333378] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[14.333808] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[14.334198] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[14.334360] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[14.334710] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[14.334982] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[14.335249] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfacesConfig.cmake\n'}
+[14.335859] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfacesConfig-version.cmake\n'}
+[14.336660] (robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/Robotics/robot_workspace/install/robot_interfaces/share/robot_interfaces/package.xml\n'}
+[14.344239] (robot_interfaces) CommandEnded: {'returncode': 0}
+[14.381755] (robot_interfaces) JobEnded: {'identifier': 'robot_interfaces', 'rc': 0}
+[14.384256] (first_package) JobStarted: {'identifier': 'first_package'}
+[14.419506] (-) TimerEvent: {}
+[14.520646] (-) TimerEvent: {}
+[14.622716] (-) TimerEvent: {}
+[14.724635] (-) TimerEvent: {}
+[14.825536] (-) TimerEvent: {}
+[14.927686] (-) TimerEvent: {}
+[15.029562] (-) TimerEvent: {}
+[15.133493] (-) TimerEvent: {}
+[15.235512] (-) TimerEvent: {}
+[15.338538] (-) TimerEvent: {}
+[15.439532] (-) TimerEvent: {}
+[15.544525] (-) TimerEvent: {}
+[15.645539] (-) TimerEvent: {}
+[15.685056] (first_package) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/first_package', 'build', '--build-base', '/workspaces/Robotics/robot_workspace/build/first_package/build', 'install', '--record', '/workspaces/Robotics/robot_workspace/build/first_package/install.log', '--install-scripts', '$base/lib/first_package', '--single-version-externally-managed', 'install_data'], 'cwd': '/workspaces/Robotics/robot_workspace/src/first_package', 'env': {'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '0b18ec296121', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib:/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/workspaces/Robotics', 'TERM_PROGRAM_VERSION': '1.139.0', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-ec18fbf2-90fb-430c-970f-f32afa25e5a6.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'UV_USE_IO_URING': '0', 'PATH': '/vscode/vscode-server/bin/linux-x64/2242ebbb54efeeb0129e08e919e7e8d43033cd83/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/vscode-ssh-auth-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock"]', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-c518d268c8603c90.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/0d75e5c7d973eda02579d67f48b364b8/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-4bb5a808e4.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/tmp/vscode-ssh-auth-66a9bef8-fd48-45c8-89e2-3c0519e3e00e.sock', 'AMENT_PREFIX_PATH': '/workspaces/Robotics/robot_workspace/install/robot_interfaces:/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/Robotics/robot_workspace/build/first_package', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/Robotics/robot_workspace/build/first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages:/workspaces/Robotics/robot_workspace/install/robot_interfaces/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/Robotics/robot_workspace/install/robot_interfaces:/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor'}, 'shell': False}
+[15.746523] (-) TimerEvent: {}
+[15.847523] (-) TimerEvent: {}
+[15.949532] (-) TimerEvent: {}
+[16.048343] (first_package) StdoutLine: {'line': b'running egg_info\n'}
+[16.049618] (-) TimerEvent: {}
+[16.062994] (first_package) StdoutLine: {'line': b'writing ../../build/first_package/first_package.egg-info/PKG-INFO\n'}
+[16.064011] (first_package) StdoutLine: {'line': b'writing dependency_links to ../../build/first_package/first_package.egg-info/dependency_links.txt\n'}
+[16.064938] (first_package) StdoutLine: {'line': b'writing entry points to ../../build/first_package/first_package.egg-info/entry_points.txt\n'}
+[16.065630] (first_package) StdoutLine: {'line': b'writing requirements to ../../build/first_package/first_package.egg-info/requires.txt\n'}
+[16.066111] (first_package) StdoutLine: {'line': b'writing top-level names to ../../build/first_package/first_package.egg-info/top_level.txt\n'}
+[16.096649] (first_package) StdoutLine: {'line': b"reading manifest file '../../build/first_package/first_package.egg-info/SOURCES.txt'\n"}
+[16.099136] (first_package) StdoutLine: {'line': b"writing manifest file '../../build/first_package/first_package.egg-info/SOURCES.txt'\n"}
+[16.099806] (first_package) StdoutLine: {'line': b'running build\n'}
+[16.100371] (first_package) StdoutLine: {'line': b'running build_py\n'}
+[16.100850] (first_package) StdoutLine: {'line': b'copying first_package/add_two_integers_server.py -> /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package\n'}
+[16.102285] (first_package) StdoutLine: {'line': b'running install\n'}
+[16.109828] (first_package) StdoutLine: {'line': b'running install_lib\n'}
+[16.126164] (first_package) StdoutLine: {'line': b'copying /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package/add_two_integers_server.py -> /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package\n'}
+[16.129153] (first_package) StdoutLine: {'line': b'byte-compiling /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package/add_two_integers_server.py to add_two_integers_server.cpython-312.pyc\n'}
+[16.134697] (first_package) StdoutLine: {'line': b'running install_data\n'}
+[16.135741] (first_package) StdoutLine: {'line': b'running install_egg_info\n'}
+[16.150517] (-) TimerEvent: {}
+[16.151946] (first_package) StdoutLine: {'line': b"removing '/workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[16.154132] (first_package) StdoutLine: {'line': b'Copying ../../build/first_package/first_package.egg-info to /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package-0.0.0-py3.12.egg-info\n'}
+[16.162462] (first_package) StdoutLine: {'line': b'running install_scripts\n'}
+[16.251504] (-) TimerEvent: {}
+[16.279069] (first_package) StdoutLine: {'line': b'Installing add_two_integers script to /workspaces/Robotics/robot_workspace/install/first_package/lib/first_package\n'}
+[16.280474] (first_package) StdoutLine: {'line': b"writing list of installed files to '/workspaces/Robotics/robot_workspace/build/first_package/install.log'\n"}
+[16.312019] (first_package) CommandEnded: {'returncode': 0}
+[16.328586] (first_package) JobEnded: {'identifier': 'first_package', 'rc': 0}
+[16.331326] (-) EventReactorShutdown: {}

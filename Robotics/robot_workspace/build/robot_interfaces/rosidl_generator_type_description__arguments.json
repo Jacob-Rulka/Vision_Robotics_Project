@@ -1,0 +1,12 @@
+{
+  "package_name": "robot_interfaces",
+  "output_dir": "/workspaces/Robotics/robot_workspace/build/robot_interfaces/rosidl_generator_type_description/robot_interfaces",
+  "idl_tuples": [
+    "/workspaces/Robotics/robot_workspace/build/robot_interfaces/rosidl_adapter/robot_interfaces:msg/HardwareStatus.idl",
+    "/workspaces/Robotics/robot_workspace/build/robot_interfaces/rosidl_adapter/robot_interfaces:srv/AddTwoIntegers.idl"
+  ],
+  "include_paths": [
+    "service_msgs:/opt/ros/kilted/share/service_msgs",
+    "builtin_interfaces:/opt/ros/kilted/share/builtin_interfaces"
+  ]
+}

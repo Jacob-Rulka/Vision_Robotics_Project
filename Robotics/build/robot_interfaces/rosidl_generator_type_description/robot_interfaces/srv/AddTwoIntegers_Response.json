@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "robot_interfaces/srv/AddTwoIntegers_Response",
+      "fields": [
+        {
+          "name": "total",
+          "type": {
+            "type_id": 8,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "robot_interfaces/srv/AddTwoIntegers_Response",
+      "hash_string": "RIHS01_99db2ee5796d7609fe4f66ee9c05703c2a4f8804497ccf04fa5d6f8ec8c3800b"
+    }
+  ]
+}

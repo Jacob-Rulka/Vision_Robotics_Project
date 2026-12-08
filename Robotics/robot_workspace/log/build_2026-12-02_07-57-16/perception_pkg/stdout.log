@@ -1,0 +1,28 @@
+running egg_info
+creating ../../build/perception_pkg/perception_pkg.egg-info
+writing ../../build/perception_pkg/perception_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/perception_pkg/perception_pkg.egg-info/dependency_links.txt
+writing requirements to ../../build/perception_pkg/perception_pkg.egg-info/requires.txt
+writing top-level names to ../../build/perception_pkg/perception_pkg.egg-info/top_level.txt
+writing manifest file '../../build/perception_pkg/perception_pkg.egg-info/SOURCES.txt'
+reading manifest file '../../build/perception_pkg/perception_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/perception_pkg/perception_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /workspaces/Robotics/robot_workspace/build/perception_pkg/build/lib/perception_pkg
+copying perception_pkg/__init__.py -> /workspaces/Robotics/robot_workspace/build/perception_pkg/build/lib/perception_pkg
+copying perception_pkg/py.typed -> /workspaces/Robotics/robot_workspace/build/perception_pkg/build/lib/perception_pkg
+running install
+running install_lib
+creating /workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages/perception_pkg
+copying /workspaces/Robotics/robot_workspace/build/perception_pkg/build/lib/perception_pkg/__init__.py -> /workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages/perception_pkg
+copying /workspaces/Robotics/robot_workspace/build/perception_pkg/build/lib/perception_pkg/py.typed -> /workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages/perception_pkg
+byte-compiling /workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages/perception_pkg/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /workspaces/Robotics/robot_workspace/install/perception_pkg/share/ament_index/resource_index/packages
+copying resource/perception_pkg -> /workspaces/Robotics/robot_workspace/install/perception_pkg/share/ament_index/resource_index/packages
+copying package.xml -> /workspaces/Robotics/robot_workspace/install/perception_pkg/share/perception_pkg
+running install_egg_info
+Copying ../../build/perception_pkg/perception_pkg.egg-info to /workspaces/Robotics/robot_workspace/install/perception_pkg/lib/python3.12/site-packages/perception_pkg-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/workspaces/Robotics/robot_workspace/build/perception_pkg/install.log'

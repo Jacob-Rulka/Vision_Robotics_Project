@@ -1,0 +1,31 @@
+[1.246s] Invoking command in '/workspaces/Robotics/robot_workspace/src/first_package': PYTHONPATH=/workspaces/Robotics/robot_workspace/build/first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/first_package build --build-base /workspaces/Robotics/robot_workspace/build/first_package/build install --record /workspaces/Robotics/robot_workspace/build/first_package/install.log --install-scripts $base/lib/first_package --single-version-externally-managed install_data
+[1.686s] running egg_info
+[1.704s] writing ../../build/first_package/first_package.egg-info/PKG-INFO
+[1.705s] writing dependency_links to ../../build/first_package/first_package.egg-info/dependency_links.txt
+[1.706s] writing entry points to ../../build/first_package/first_package.egg-info/entry_points.txt
+[1.707s] writing requirements to ../../build/first_package/first_package.egg-info/requires.txt
+[1.708s] writing top-level names to ../../build/first_package/first_package.egg-info/top_level.txt
+[1.752s] reading manifest file '../../build/first_package/first_package.egg-info/SOURCES.txt'
+[1.754s] writing manifest file '../../build/first_package/first_package.egg-info/SOURCES.txt'
+[1.756s] running build
+[1.756s] running build_py
+[1.757s] copying first_package/client_node.py -> /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package
+[1.765s] copying first_package/server_node.py -> /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package
+[1.767s] running install
+[1.779s] running install_lib
+[1.802s] copying /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package/client_node.py -> /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package
+[1.804s] copying /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package/server_node.py -> /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package
+[1.806s] byte-compiling /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package/client_node.py to client_node.cpython-312.pyc
+[1.813s] byte-compiling /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package/server_node.py to server_node.cpython-312.pyc
+[1.820s] running install_data
+[1.821s] running install_egg_info
+[1.842s] removing '/workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package-0.0.0-py3.12.egg-info' (and everything under it)
+[1.844s] Copying ../../build/first_package/first_package.egg-info to /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package-0.0.0-py3.12.egg-info
+[1.856s] running install_scripts
+[2.019s] Installing client_node script to /workspaces/Robotics/robot_workspace/install/first_package/lib/first_package
+[2.021s] Installing first_node script to /workspaces/Robotics/robot_workspace/install/first_package/lib/first_package
+[2.022s] Installing publisher_node script to /workspaces/Robotics/robot_workspace/install/first_package/lib/first_package
+[2.022s] Installing server_node script to /workspaces/Robotics/robot_workspace/install/first_package/lib/first_package
+[2.028s] Installing subscriber_node script to /workspaces/Robotics/robot_workspace/install/first_package/lib/first_package
+[2.031s] writing list of installed files to '/workspaces/Robotics/robot_workspace/build/first_package/install.log'
+[2.062s] Invoked command in '/workspaces/Robotics/robot_workspace/src/first_package' returned '0': PYTHONPATH=/workspaces/Robotics/robot_workspace/build/first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/first_package build --build-base /workspaces/Robotics/robot_workspace/build/first_package/build install --record /workspaces/Robotics/robot_workspace/build/first_package/install.log --install-scripts $base/lib/first_package --single-version-externally-managed install_data

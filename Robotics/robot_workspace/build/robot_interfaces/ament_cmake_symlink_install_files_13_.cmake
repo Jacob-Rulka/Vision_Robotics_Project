@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/workspaces/Robotics/robot_workspace/src/robot_interfaces" FILES "/workspaces/Robotics/robot_workspace/src/robot_interfaces/package.xml" "DESTINATION" "share/robot_interfaces")

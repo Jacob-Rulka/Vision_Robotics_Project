@@ -1,0 +1,32 @@
+running egg_info
+creating ../../build/first_package/first_package.egg-info
+writing ../../build/first_package/first_package.egg-info/PKG-INFO
+writing dependency_links to ../../build/first_package/first_package.egg-info/dependency_links.txt
+writing requirements to ../../build/first_package/first_package.egg-info/requires.txt
+writing top-level names to ../../build/first_package/first_package.egg-info/top_level.txt
+writing manifest file '../../build/first_package/first_package.egg-info/SOURCES.txt'
+reading manifest file '../../build/first_package/first_package.egg-info/SOURCES.txt'
+writing manifest file '../../build/first_package/first_package.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /workspaces/Robotics/robot_workspace/build/first_package/build
+creating /workspaces/Robotics/robot_workspace/build/first_package/build/lib
+creating /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package
+copying first_package/__init__.py -> /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package
+copying first_package/py.typed -> /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package
+running install
+running install_lib
+creating /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package
+copying /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package/__init__.py -> /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package
+copying /workspaces/Robotics/robot_workspace/build/first_package/build/lib/first_package/py.typed -> /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package
+byte-compiling /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /workspaces/Robotics/robot_workspace/install/first_package/share/ament_index
+creating /workspaces/Robotics/robot_workspace/install/first_package/share/ament_index/resource_index
+creating /workspaces/Robotics/robot_workspace/install/first_package/share/ament_index/resource_index/packages
+copying resource/first_package -> /workspaces/Robotics/robot_workspace/install/first_package/share/ament_index/resource_index/packages
+copying package.xml -> /workspaces/Robotics/robot_workspace/install/first_package/share/first_package
+running install_egg_info
+Copying ../../build/first_package/first_package.egg-info to /workspaces/Robotics/robot_workspace/install/first_package/lib/python3.12/site-packages/first_package-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/workspaces/Robotics/robot_workspace/build/first_package/install.log'

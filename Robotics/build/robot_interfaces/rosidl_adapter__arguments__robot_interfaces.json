@@ -1,0 +1,7 @@
+{
+  "package_name": "robot_interfaces",
+  "non_idl_tuples": [
+    "/workspaces/Robotics/robot_workspace/src/robot_interfaces:msg/HardwareStatus.msg",
+    "/workspaces/Robotics/robot_workspace/src/robot_interfaces:srv/AddTwoIntegers.srv"
+  ]
+}

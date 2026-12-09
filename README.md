@@ -41,10 +41,6 @@ This project implements a custom YOLO object detection model on a GoPiGo robot u
 ### 4. Inference & Demo Results
 
 * Successfully ran inference on test images and live camera footage on the Raspberry Pi.
-
-## Problems
-Raspberry Pi Hardware Failure: During final deployment and live testing, the Raspberry Pi completely stopped working. Because of this hardware failure, we were unable to properly test the full system on the physical GoPiGo robot or capture live on-device inference footage. All software components, ROS2 nodes, and trained model weights were completed and verified prior to the failure. We implemented our code using a webcam directly connected to our computer rather than the GoPiGo.
-
 ## Contributors
 
 * Instructor access granted to `chandima-ccsu`

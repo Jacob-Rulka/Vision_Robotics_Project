@@ -58,5 +58,4 @@ Raspberry Pi Hardware Failure: During final deployment and live testing, the Ras
 
 ## Contributors
 
-* `[Your Name]` (`[GitHub Username]`)
 * Instructor access granted to `chandima-ccsu`

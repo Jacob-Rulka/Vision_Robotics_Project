@@ -53,27 +53,8 @@ This project implements a custom YOLO object detection model on a GoPiGo robot u
 * Successfully ran inference on test images and live camera footage on the Raspberry Pi.
 * **Demo Video Link:** `[Insert Link]`
 
-## How to Run
-
-1. Build and source the ROS2 workspace:
-
-```bash
-cd ~/ros2_ws
-colcon build
-source install/setup.bash
-```
-
-2. Run the camera publisher node:
-
-```bash
-ros2 run crazy_taxi_pkg camera_publisher
-```
-
-3. In a new terminal, run the YOLO inference subscriber node:
-
-```bash
-ros2 run crazy_taxi_pkg yolo_subscriber
-```
+## Problems
+Raspberry Pi Hardware Failure: During final deployment and live testing, the Raspberry Pi completely stopped working. Because of this hardware failure, we were unable to properly test the full system on the physical GoPiGo robot or capture live on-device inference footage. All software components, ROS2 nodes, and trained model weights were completed and verified prior to the failure.
 
 ## Contributors
 

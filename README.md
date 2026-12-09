@@ -31,11 +31,11 @@ This project implements a custom YOLO object detection model on a GoPiGo robot u
 
 **Training & Evaluation Graphs:**
 
-![Training Results](results/results.png)
+![Training Results](media/results.png)
 
-![Normalized Confusion Matrix](results/confusion_matrix_normalized.png)
+![Normalized Confusion Matrix](media/confusion_matrix_normalized.png)
 
-![Validation Predictions](results/val_batch2_pred.jpg)
+![Validation Predictions](media/val_batch2_pred.jpg)
 
 ### 2. Hardware & Setup
 

@@ -16,18 +16,8 @@ This project implements a custom YOLO object detection model on a GoPiGo robot u
 ### 1. YOLO Model Training
 
 * Segmented and labeled training footage (strictly before the 40-minute mark) into three classes:
-  * `human`: 4,135 instances
-  * `bus`: 115 instances
-  * `semi`: 49 instances
 * Split data into Train (`[X%]`), Validation (`[X%]`), and Test (`[X%]`) sets.
 * Trained the model using Ultralytics YOLO for 50 epochs.
-
-**Training Metrics (at Epoch 50):**
-
-* **mAP@50:** ~0.90
-* **mAP@50-95:** ~0.48
-* **Precision:** ~0.86
-* **Recall:** ~0.86
 
 **Training & Evaluation Graphs:**
 
@@ -51,10 +41,9 @@ This project implements a custom YOLO object detection model on a GoPiGo robot u
 ### 4. Inference & Demo Results
 
 * Successfully ran inference on test images and live camera footage on the Raspberry Pi.
-* **Demo Video Link:** `[Insert Link]`
 
 ## Problems
-Raspberry Pi Hardware Failure: During final deployment and live testing, the Raspberry Pi completely stopped working. Because of this hardware failure, we were unable to properly test the full system on the physical GoPiGo robot or capture live on-device inference footage. All software components, ROS2 nodes, and trained model weights were completed and verified prior to the failure.
+Raspberry Pi Hardware Failure: During final deployment and live testing, the Raspberry Pi completely stopped working. Because of this hardware failure, we were unable to properly test the full system on the physical GoPiGo robot or capture live on-device inference footage. All software components, ROS2 nodes, and trained model weights were completed and verified prior to the failure. We implemented our code using a webcam directly connected to our computer rather than the GoPiGo.
 
 ## Contributors
 

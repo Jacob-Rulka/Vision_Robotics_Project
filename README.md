@@ -16,7 +16,7 @@ This project implements a custom YOLO object detection model on a GoPiGo robot u
 ### 1. YOLO Model Training
 
 * Segmented and labeled training footage (strictly before the 40-minute mark) into three classes:
-* Split data into Train (`[X%]`), Validation (`[X%]`), and Test (`[X%]`) sets.
+* Split data into Train (`80%`), Validation (`20%`).
 * Trained the model using Ultralytics YOLO for 50 epochs.
 
 **Training & Evaluation Graphs:**
